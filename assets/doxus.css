@@ -214,6 +214,13 @@ section[id] { scroll-margin-top: 90px; }
 .meta-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--doxus-yellow); font-weight: 700; }
 .meta-value { font-size: 0.92rem; font-weight: 600; color: var(--bg-white); }
 
+/* Logo del cliente */
+.client-head { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.25rem; flex-wrap: wrap; }
+.client-head .hero-title { margin-bottom: 0; }
+.client-logo { height: 76px; width: auto; display: block; border-radius: 0.4rem; }
+.client-logo-footer { height: 44px; width: auto; display: block; border-radius: 0.25rem; }
+@media (max-width: 420px) { .client-logo { height: 60px; } }
+
 /* ---------- CONTENEDOR Y TARJETAS ---------- */
 .main-content {
     max-width: 1200px;
