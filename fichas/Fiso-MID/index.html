@@ -12,7 +12,7 @@
             try { ok = sessionStorage.getItem('doxus_opel_xarea_acceso') === 'true'; } catch (e) {}
             if (!ok) {
                 document.documentElement.style.visibility = 'hidden';
-                location.replace('../../?f=torre-guardabox');
+                location.replace('../../?f=Fiso-MID');
             }
         })();
     </script>
@@ -35,9 +35,8 @@
                 <a href="#apartado-02">02. Arquitectura</a>
                 <a href="#apartado-03">03. Preliminares</a>
                 <a href="#apartado-04">04. Clausulado</a>
-                <a href="#apartado-05">05. Por resolver</a>
-                <a href="#apartado-06">06. Conclusiones</a>
-                <a href="#apartado-07">07. Documentos</a>
+                <a href="#apartado-05">05. Conclusiones</a>
+                <a href="#apartado-06">06. Documentos</a>
             </nav>
         </div>
     </header>
@@ -280,7 +279,7 @@
                             <td class="cell-v4 muted">Sin cambios en v4.</td>
                         </tr>
                         <tr class="clause-row" data-status="v4 alert">
-                            <td class="sticky-col"><span class="clause-name">Prohibición de gravar el patrimonio</span><span class="status-pill pill-alert">Puntos 2 y 4</span></td>
+                            <td class="sticky-col"><span class="clause-name">Prohibición de gravar el patrimonio</span><span class="status-pill pill-alert">Requiere armonización</span></td>
                             <td>Menciones dispersas en las Cláusulas 7ª y 28ª.</td>
                             <td class="col-bim"><strong>Cláusula 8ª:</strong> blindaje expreso. Prohíbe hipotecar el inmueble y también prohíbe gravar derechos fideicomisarios (numeral 4).</td>
                             <td class="cell-v4"><ul class="subcard-list">
@@ -289,7 +288,7 @@
                                 </ul></td>
                         </tr>
                         <tr class="clause-row" data-status="v4 alert">
-                            <td class="sticky-col"><span class="clause-name">Fines del fideicomiso</span><span class="status-pill pill-alert">Punto 1</span></td>
+                            <td class="sticky-col"><span class="clause-name">Fines del fideicomiso</span><span class="status-pill pill-alert">Requiere armonización</span></td>
                             <td><strong>Cláusula 6ª:</strong> dividida en 3 apartados (Generales, Inmueble, Dinero).</td>
                             <td class="col-bim"><strong>Cláusula 9ª:</strong> lista numerada (1 al 14). Mandato sin representación a B; las rentas entran a la <em>Cuenta de Cobranza</em>.</td>
                             <td class="cell-v4"><ul class="subcard-list">
@@ -328,7 +327,7 @@
                                 </ul></td>
                         </tr>
                         <tr class="clause-row" data-status="v4 alert">
-                            <td class="sticky-col"><span class="clause-name">Comité Técnico y gobernanza</span><span class="status-pill pill-alert">Punto 3</span></td>
+                            <td class="sticky-col"><span class="clause-name">Comité Técnico y gobernanza</span><span class="status-pill pill-alert">Decisión comercial</span></td>
                             <td><strong>Cláusula 14ª:</strong> B tiene 2 miembros y <strong>voto de calidad</strong> en empates.</td>
                             <td class="col-bim"><strong>Cláusula 14ª:</strong> elimina el voto de calidad; exige voto conjunto de A + B para mayoría simple; crea proceso de <em>Desacuerdo</em>.</td>
                             <td class="cell-v4"><ul class="subcard-list">
@@ -349,7 +348,7 @@
                             <td class="cell-v4 muted">Sin cambios en v4.</td>
                         </tr>
                         <tr class="clause-row" data-status="v4 alert">
-                            <td class="sticky-col"><span class="clause-name">Transmisión de derechos y controversias</span><span class="status-pill pill-alert">Punto 2</span></td>
+                            <td class="sticky-col"><span class="clause-name">Transmisión de derechos y controversias</span><span class="status-pill pill-alert">Requiere armonización</span></td>
                             <td><strong>Cláusulas 28ª y 25ª:</strong> cesión, Drag/Tag Along (65%) y arbitraje CAM (3 árbitros, sede Guadalajara).</td>
                             <td class="col-bim"><strong>Cláusulas 41ª y 42ª:</strong> mantiene la prohibición de gravar derechos (41ª-II) e integra arbitraje expedito para desacuerdos.</td>
                             <td class="cell-v4"><ul class="subcard-list">
@@ -369,76 +368,14 @@
             <p class="table-footnote">En celular, deslice la tabla hacia los lados para ver todas las columnas.</p>
         </section>
 
-        <!-- APARTADO 05: PUNTOS POR RESOLVER -->
+        <!-- APARTADO 05: CONCLUSIONES -->
         <section class="card-presentation" id="apartado-05">
-            <div class="card-header">
-                <div class="card-title-group">
-                    <div class="title-accent-bar"></div>
-                    <h2 class="card-title">4 puntos por resolver en la v4</h2>
-                </div>
-                <span class="section-tag">Apartado 05</span>
-            </div>
-            <p class="section-intro">Observaciones identificadas tras el control de cambios para limpiar inconsistencias de redacción y validar reglas de gobernanza antes de pasar a firma.</p>
-
-            <div class="points-grid">
-                <div class="point-card">
-                    <div class="point-head">
-                        <div class="point-title-group">
-                            <span class="step-number">1</span>
-                            <h3 class="point-title">Armonizar la cobranza del Administrador</h3>
-                        </div>
-                        <span class="status-pill pill-v4">Consistencia interna</span>
-                    </div>
-                    <div class="point-ref">Cláusula 9ª (numeral 5) vs. Cláusulas 1ª, 2ª y 10ª</div>
-                    <p class="point-text">Al incluir la figura del <em>Administrador</em> en la Cláusula 9ª, se redactó que éste cobrará las rentas directamente sin que ingresen al Fideicomiso. Para evitar contradicciones con la Cláusula 10ª (que exige depositar todo en la <code class="term">CUENTA DE COBRANZA</code>), basta precisar que el Administrador gestiona la cobranza, pero los pagos deben liquidarse directamente en la Cuenta de Cobranza fiduciaria.</p>
-                </div>
-
-                <div class="point-card">
-                    <div class="point-head">
-                        <div class="point-title-group">
-                            <span class="step-number">2</span>
-                            <h3 class="point-title">Alinear la regla sobre gravamen de derechos</h3>
-                        </div>
-                        <span class="status-pill pill-v4">Consistencia interna</span>
-                    </div>
-                    <div class="point-ref">Cláusula 8ª (numeral 4) vs. Cláusula 41ª (fracción II)</div>
-                    <p class="point-text">El inmueble y las bodegas siguen 100% blindados contra hipotecas. Sin embargo, respecto a los <em>derechos fideicomisarios</em> personales de cada parte, la Cláusula 8ª-4 ahora remite a la Cláusula 41ª como si estuvieran permitidos, mientras que la Cláusula 41ª-II sigue prohibiéndolos. Solo requiere definir si se mantiene la prohibición o se permite previa autorización del Comité.</p>
-                </div>
-
-                <div class="point-card decision">
-                    <div class="point-head">
-                        <div class="point-title-group">
-                            <span class="step-number">3</span>
-                            <h3 class="point-title">Validar las reglas de mayoría en el Comité Técnico</h3>
-                        </div>
-                        <span class="status-pill pill-alert">Decisión comercial</span>
-                    </div>
-                    <div class="point-ref">Cláusula 14ª (fracciones II.e y III.2)</div>
-                    <p class="point-text">Las decisiones patrimoniales mayores (venta de unidades, reversión, cambio de uso) siguen protegidas por <strong>unanimidad</strong>. En la v4 se restituyó a B el voto de calidad y la mayoría de 2 votos para decisiones operativas (presupuestos, comisiones, diluciones). Conviene confirmar si A acepta este esquema operativo o si desea conservar su voto necesario en temas de dilución y presupuestos.</p>
-                </div>
-
-                <div class="point-card minor">
-                    <div class="point-head">
-                        <div class="point-title-group">
-                            <span class="step-number">4</span>
-                            <h3 class="point-title">Limpieza tipográfica y numeración</h3>
-                        </div>
-                        <span class="status-pill pill-same">Edición menor</span>
-                    </div>
-                    <div class="point-ref">Cláusula 8ª (numerales 6 y 7) y Cláusula 13ª (numeral 5)</div>
-                    <p class="point-text">Ajuste puramente formal: eliminar la duplicidad de los dos últimos párrafos de la Cláusula 8ª (que se copiaron dos veces al editar el documento) y recorrer la numeración del inciso (iii) en el apartado de compensación de la Cláusula 13ª.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- APARTADO 06: CONCLUSIONES -->
-        <section class="card-presentation" id="apartado-06">
             <div class="card-header">
                 <div class="card-title-group">
                     <div class="title-accent-bar"></div>
                     <h2 class="card-title">Conclusiones y siguientes pasos</h2>
                 </div>
-                <span class="section-tag">Apartado 06</span>
+                <span class="section-tag">Apartado 05</span>
             </div>
 
             <div class="verdict">
@@ -448,22 +385,22 @@
                     El paso a BIM mantiene el inmueble protegido contra gravámenes, mete las rentas a la <strong>Cuenta de Cobranza</strong> fiduciaria y agrega la reversión por incumplimiento. La v4 cierra el pago garantizado de <strong>$80,000 MXN (IVA incl.) por 12 meses</strong> e incorpora al Administrador, pero cambia el equilibrio del Comité Técnico a favor de B.
                 </p>
                 <ol class="verdict-steps">
-                    <li><strong>Decidir</strong> si A acepta el voto de calidad de B en decisiones operativas (Punto 3).</li>
-                    <li><strong>Definir</strong> si se permite o se prohíbe gravar derechos fideicomisarios y alinear las Cláusulas 8ª-4 y 41ª-II (Punto 2).</li>
-                    <li><strong>Precisar</strong> que el Administrador cobra, pero los pagos se depositan en la Cuenta de Cobranza (Punto 1).</li>
-                    <li><strong>Limpiar</strong> los párrafos duplicados de la Cláusula 8ª y la numeración de la Cláusula 13ª (Punto 4).</li>
+                    <li><strong>Decidir</strong> si A acepta el voto de calidad de B en decisiones operativas.</li>
+                    <li><strong>Definir</strong> si se permite o se prohíbe gravar derechos fideicomisarios y alinear las Cláusulas 8ª-4 y 41ª-II.</li>
+                    <li><strong>Precisar</strong> que el Administrador cobra, pero los pagos se depositan en la Cuenta de Cobranza.</li>
+                    <li><strong>Limpiar</strong> los párrafos duplicados de la Cláusula 8ª y la numeración de la Cláusula 13ª.</li>
                 </ol>
             </div>
         </section>
 
-        <!-- APARTADO 07: DOCUMENTOS -->
-        <section class="card-presentation" id="apartado-07">
+        <!-- APARTADO 06: DOCUMENTOS -->
+        <section class="card-presentation" id="apartado-06">
             <div class="card-header">
                 <div class="card-title-group">
                     <div class="title-accent-bar"></div>
                     <h2 class="card-title">Documentos analizados</h2>
                 </div>
-                <span class="section-tag">Apartado 07</span>
+                <span class="section-tag">Apartado 06</span>
             </div>
 
             <div class="table-responsive">
@@ -506,8 +443,13 @@
     <!-- PIE DE PÁGINA -->
     <footer class="site-footer">
         <div class="footer-container">
-            <div class="logo-wrapper">
-                <img src="../../assets/logo.png" alt="DOXUS" class="footer-logo-img">
+            <div class="footer-logos-stack">
+                <div class="logo-wrapper">
+                    <img src="../../assets/logo.png" alt="DOXUS" class="footer-logo-img">
+                </div>
+                <div class="logo-wrapper">
+                    <img src="../../assets/logo-coparmex-blanco.png" alt="COPARMEX" class="partner-logo-footer">
+                </div>
             </div>
             <div class="footer-texts">
                 <div class="footer-signature">MAXIMILIANO ARÉCHIGA-MORALES</div>

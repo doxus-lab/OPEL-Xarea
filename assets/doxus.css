@@ -633,6 +633,8 @@ code.term {
     flex-wrap: wrap;
 }
 .footer-logo-img { height: 44px; width: auto; display: block; }
+.footer-logos-stack { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
+.partner-logo-footer { height: 40px; width: auto; display: block; object-fit: contain; }
 .footer-texts { max-width: 720px; text-align: right; margin-left: auto; }
 .footer-signature {
     font-weight: 800;
