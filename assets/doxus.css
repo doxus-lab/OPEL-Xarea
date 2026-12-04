@@ -173,6 +173,15 @@ section[id] { scroll-margin-top: 90px; }
     text-transform: uppercase;
 }
 .nav-client strong { color: var(--doxus-yellow); }
+.nav-client-group, .nav-brand-group { display: flex; align-items: center; gap: 0.85rem; flex-shrink: 0; }
+.nav-client-logo { height: 28px; width: auto; display: block; }
+.nav-divider { width: 1px; height: 26px; background-color: rgba(255, 255, 255, 0.25); }
+@media (max-width: 640px) {
+    .nav-client-group, .nav-brand-group { gap: 0.6rem; }
+    .nav-client-logo { height: 24px; }
+    .nav-divider { height: 22px; }
+    .nav-brand-group .nav-logo-img { height: 30px; }
+}
 
 /* ---------- ENCABEZADO ---------- */
 .hero-header { background-color: var(--doxus-blue); color: var(--bg-white); padding: 4rem 1.5rem 4.5rem; }
