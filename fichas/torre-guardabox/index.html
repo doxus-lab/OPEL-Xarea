@@ -226,7 +226,7 @@
                 </div>
                 <span class="section-tag">Apartado 04</span>
             </div>
-            <p class="section-intro">Detalle de cada bloque temático y clasificación de las ediciones realizadas en la versión v4. Toque un bloque para abrirlo.</p>
+            <p class="section-intro">Detalle de cada bloque temático y clasificación de las ediciones realizadas en la versión v4.</p>
 
             <div class="toolbar">
                 <div class="filter-group" role="group" aria-label="Filtrar bloques">
@@ -234,314 +234,139 @@
                     <button type="button" class="filter-btn" data-filter="v4">Editados en v4 (<span data-count="v4"></span>)</button>
                     <button type="button" class="filter-btn" data-filter="alert">Requieren armonización (<span data-count="alert"></span>)</button>
                 </div>
-                <button type="button" class="btn-toggle-all" id="toggle-all-btn">Expandir todos</button>
             </div>
-            <input type="search" id="search-input" class="search-input" placeholder="Buscar tema (ej. Administrador, Comité, Reversión)…" aria-label="Buscar en el clausulado">
-            <p class="empty-msg" id="empty-msg">No hay bloques que coincidan con la búsqueda.</p>
+            <input type="search" id="search-input" class="search-input" placeholder="Buscar tema (ej. Administrador, Comité, Reversión)…" aria-label="Buscar en el cuadro comparativo">
+            <p class="empty-msg" id="empty-msg">No hay filas que coincidan con la búsqueda.</p>
 
-            <div class="accordion-list">
-
-                <div class="accordion-item" data-status="v4">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-header-left">
-                            <span class="badge-id">Bloque 01</span>
-                            <span class="accordion-title">Definiciones</span>
-                            <span class="status-pill pill-v4">Ajuste operativo v4</span>
-                        </div>
-                        <span class="accordion-chevron">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="subcards-grid">
-                            <div class="subcard"><div class="subcard-label">Bancrea (v3)</div><div class="subcard-value muted">No existe cláusula de definiciones.</div></div>
-                            <div class="subcard"><div class="subcard-label">BIM base (v3)</div><div class="subcard-value"><strong>Cláusula 1ª:</strong> 26 términos definidos en orden alfabético.</div></div>
-                            <div class="subcard subcard-full"><div class="subcard-label">Control de cambios (v4)</div>
-                                <ul class="subcard-list">
+            <div class="table-responsive clause-wrap">
+                <table class="matrix-table clause-table">
+                    <thead>
+                        <tr>
+                            <th class="sticky-col">Bloque / cláusulas</th>
+                            <th>Doc. 1: Bancrea (v3)</th>
+                            <th class="col-bim">Doc. 2: BIM base (v3)</th>
+                            <th class="cell-v4-head">Control de cambios (v4) y criterio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="clause-row" data-status="v4">
+                            <td class="sticky-col"><span class="clause-name">Definiciones</span><span class="status-pill pill-v4">Ajuste operativo v4</span></td>
+                            <td class="muted">No existe cláusula de definiciones.</td>
+                            <td class="col-bim"><strong>Cláusula 1ª:</strong> 26 términos definidos en orden alfabético.</td>
+                            <td class="cell-v4"><ul class="subcard-list">
                                     <li><strong>Añade 2 términos:</strong> <code class="term">ADMINISTRADOR</code> (operador profesional) y <code class="term">CONTRATO DE ADMINISTRACIÓN</code>.</li>
                                     <li><strong>Modifica 4 términos:</strong> <em>Arrendatarios, Comisión por Operación, Contratos de Arrendamiento</em> y <em>Reporte Mensual</em> para integrar al Administrador.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item" data-status="v4">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-header-left">
-                            <span class="badge-id">Bloque 02</span>
-                            <span class="accordion-title">Constitución y aportaciones</span>
-                            <span class="status-pill pill-v4">Ajuste operativo v4</span>
-                        </div>
-                        <span class="accordion-chevron">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="subcards-grid">
-                            <div class="subcard"><div class="subcard-label">Bancrea (v3)</div><div class="subcard-value"><strong>Cláusulas 1ª y 2ª:</strong> aportación de inmueble, $10,000 y obra.</div></div>
-                            <div class="subcard"><div class="subcard-label">BIM base (v3)</div><div class="subcard-value"><strong>Cláusula 2ª:</strong> integra aceptación fiduciaria. Añade cesión de <em>Derechos de Cobro</em>, depósito de expedientes y pena del <strong>3% mensual</strong> por desvío de flujos.</div></div>
-                            <div class="subcard subcard-full"><div class="subcard-label">Control de cambios (v4)</div>
-                                <ul class="subcard-list">
+                                </ul></td>
+                        </tr>
+                        <tr class="clause-row" data-status="v4">
+                            <td class="sticky-col"><span class="clause-name">Constitución y aportaciones</span><span class="status-pill pill-v4">Ajuste operativo v4</span></td>
+                            <td><strong>Cláusulas 1ª y 2ª:</strong> aportación de inmueble, $10,000 y obra.</td>
+                            <td class="col-bim"><strong>Cláusula 2ª:</strong> integra aceptación fiduciaria. Añade cesión de <em>Derechos de Cobro</em>, depósito de expedientes y pena del <strong>3% mensual</strong> por desvío de flujos.</td>
+                            <td class="cell-v4"><ul class="subcard-list">
                                     <li>Extiende al <strong>Administrador</strong> la obligación de depositar en la Cuenta de Cobranza en un máximo de 2 días hábiles.</li>
                                     <li><strong>Ajuste de tasa moratoria:</strong> cambia la pena por depósito tardío del 3% mensual al <strong>interés legal vigente</strong>.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item" data-status="same">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-header-left">
-                            <span class="badge-id">Bloque 03</span>
-                            <span class="accordion-title">Partes, fideicomisarios y sustitutos</span>
-                            <span class="status-pill pill-same">Sin cambios sustantivos</span>
-                        </div>
-                        <span class="accordion-chevron">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="subcards-grid">
-                            <div class="subcard"><div class="subcard-label">Bancrea (v3)</div><div class="subcard-value"><strong>Cláusulas 3ª y 4ª:</strong> designa fideicomisarios y sustitutos antes de definir formalmente a las Partes.</div></div>
-                            <div class="subcard"><div class="subcard-label">BIM base (v3)</div><div class="subcard-value"><strong>Cláusulas 3ª, 4ª y 5ª:</strong> ordena lógicamente (Partes → Designación → Sustitutos en cláusula autónoma).</div></div>
-                            <div class="subcard subcard-full"><div class="subcard-label">Control de cambios (v4)</div><div class="subcard-value muted">Sin cambios sustantivos en v4 (solo ajuste de formato en la Cláusula 5ª).</div></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item" data-status="same">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-header-left">
-                            <span class="badge-id">Bloque 04</span>
-                            <span class="accordion-title">Validez de títulos y patrimonio</span>
-                            <span class="status-pill pill-same">Sin cambios</span>
-                        </div>
-                        <span class="accordion-chevron">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="subcards-grid">
-                            <div class="subcard"><div class="subcard-label">Bancrea (v3)</div><div class="subcard-value"><strong>Cláusula 5ª (Patrimonio):</strong> excluye flujos de rentas del patrimonio fideicomitido.</div></div>
-                            <div class="subcard"><div class="subcard-label">BIM base (v3)</div><div class="subcard-value"><strong>Cláusulas 6ª y 7ª:</strong> eleva la validez de títulos a cláusula propia e integra <em>Derechos de Cobro</em> al patrimonio.</div></div>
-                            <div class="subcard subcard-full"><div class="subcard-label">Control de cambios (v4)</div><div class="subcard-value muted">Sin cambios en v4.</div></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item" data-status="v4 alert">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-header-left">
-                            <span class="badge-id">Bloque 05</span>
-                            <span class="accordion-title">Prohibición de gravar el patrimonio</span>
-                            <span class="status-pill pill-alert">Puntos 2 y 4</span>
-                        </div>
-                        <span class="accordion-chevron">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="subcards-grid">
-                            <div class="subcard"><div class="subcard-label">Bancrea (v3)</div><div class="subcard-value">Menciones dispersas en las Cláusulas 7ª y 28ª.</div></div>
-                            <div class="subcard"><div class="subcard-label">BIM base (v3)</div><div class="subcard-value"><strong>Cláusula 8ª:</strong> blindaje expreso. Prohíbe hipotecar el inmueble y también prohíbe gravar derechos fideicomisarios (numeral 4).</div></div>
-                            <div class="subcard subcard-full"><div class="subcard-label">Control de cambios (v4)</div>
-                                <ul class="subcard-list">
+                                </ul></td>
+                        </tr>
+                        <tr class="clause-row" data-status="same">
+                            <td class="sticky-col"><span class="clause-name">Partes, fideicomisarios y sustitutos</span><span class="status-pill pill-same">Sin cambios sustantivos</span></td>
+                            <td><strong>Cláusulas 3ª y 4ª:</strong> designa fideicomisarios y sustitutos antes de definir formalmente a las Partes.</td>
+                            <td class="col-bim"><strong>Cláusulas 3ª, 4ª y 5ª:</strong> ordena lógicamente (Partes → Designación → Sustitutos en cláusula autónoma).</td>
+                            <td class="cell-v4 muted">Sin cambios sustantivos en v4 (solo ajuste de formato en la Cláusula 5ª).</td>
+                        </tr>
+                        <tr class="clause-row" data-status="same">
+                            <td class="sticky-col"><span class="clause-name">Validez de títulos y patrimonio</span><span class="status-pill pill-same">Sin cambios</span></td>
+                            <td><strong>Cláusula 5ª (Patrimonio):</strong> excluye flujos de rentas del patrimonio fideicomitido.</td>
+                            <td class="col-bim"><strong>Cláusulas 6ª y 7ª:</strong> eleva la validez de títulos a cláusula propia e integra <em>Derechos de Cobro</em> al patrimonio.</td>
+                            <td class="cell-v4 muted">Sin cambios en v4.</td>
+                        </tr>
+                        <tr class="clause-row" data-status="v4 alert">
+                            <td class="sticky-col"><span class="clause-name">Prohibición de gravar el patrimonio</span><span class="status-pill pill-alert">Puntos 2 y 4</span></td>
+                            <td>Menciones dispersas en las Cláusulas 7ª y 28ª.</td>
+                            <td class="col-bim"><strong>Cláusula 8ª:</strong> blindaje expreso. Prohíbe hipotecar el inmueble y también prohíbe gravar derechos fideicomisarios (numeral 4).</td>
+                            <td class="cell-v4"><ul class="subcard-list">
                                     <li><strong>Inmueble blindado:</strong> se mantiene intacta la prohibición absoluta de hipotecar o gravar el terreno y las bodegas.</li>
                                     <li><strong>Detalle a armonizar:</strong> el numeral 4 se editó para permitir gravar <em>derechos fideicomisarios</em> conforme a la Cláusula 41ª, pero la 41ª-II sigue prohibiéndolo. Además, se duplicaron por error los párrafos 6 y 7.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item" data-status="v4 alert">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-header-left">
-                            <span class="badge-id">Bloque 06</span>
-                            <span class="accordion-title">Fines del fideicomiso</span>
-                            <span class="status-pill pill-alert">Punto 1</span>
-                        </div>
-                        <span class="accordion-chevron">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="subcards-grid">
-                            <div class="subcard"><div class="subcard-label">Bancrea (v3)</div><div class="subcard-value"><strong>Cláusula 6ª:</strong> dividida en 3 apartados (Generales, Inmueble, Dinero).</div></div>
-                            <div class="subcard"><div class="subcard-label">BIM base (v3)</div><div class="subcard-value"><strong>Cláusula 9ª:</strong> lista numerada (1 al 14). Mandato sin representación a B; las rentas entran a la <em>Cuenta de Cobranza</em>.</div></div>
-                            <div class="subcard subcard-full"><div class="subcard-label">Control de cambios (v4)</div>
-                                <ul class="subcard-list">
+                                </ul></td>
+                        </tr>
+                        <tr class="clause-row" data-status="v4 alert">
+                            <td class="sticky-col"><span class="clause-name">Fines del fideicomiso</span><span class="status-pill pill-alert">Punto 1</span></td>
+                            <td><strong>Cláusula 6ª:</strong> dividida en 3 apartados (Generales, Inmueble, Dinero).</td>
+                            <td class="col-bim"><strong>Cláusula 9ª:</strong> lista numerada (1 al 14). Mandato sin representación a B; las rentas entran a la <em>Cuenta de Cobranza</em>.</td>
+                            <td class="cell-v4"><ul class="subcard-list">
                                     <li><strong>Numeral 5:</strong> habilita contratar al <em>Administrador</em> e incluye espacios comerciales y publicitarios.</li>
                                     <li><strong>Detalle a armonizar:</strong> la nueva redacción indica que el Administrador cobrará las rentas directamente sin que pasen por la Fiduciaria, lo cual debe empatarse con la Cláusula 10ª (Cuenta de Cobranza).</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item" data-status="v4">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-header-left">
-                            <span class="badge-id">Bloque 07</span>
-                            <span class="accordion-title">Régimen de ingresos, egresos y distribuciones</span>
-                            <span class="status-pill pill-v4">Acuerdo cerrado v4</span>
-                        </div>
-                        <span class="accordion-chevron">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="subcards-grid">
-                            <div class="subcard"><div class="subcard-label">Bancrea (v3)</div><div class="subcard-value">Disperso en el Antecedente 2° y la Cláusula 6ª-III. Sin cascada bancaria.</div></div>
-                            <div class="subcard"><div class="subcard-label">BIM base (v3)</div><div class="subcard-value"><strong>Cláusula 10ª:</strong> cascada de prelación, reporte mensual, regla de insuficiencia, auditoría Big 4 y numeral 5 Bis con 3 alternativas pendientes.</div></div>
-                            <div class="subcard subcard-full"><div class="subcard-label">Control de cambios (v4)</div>
-                                <ul class="subcard-list">
+                                </ul></td>
+                        </tr>
+                        <tr class="clause-row" data-status="v4">
+                            <td class="sticky-col"><span class="clause-name">Régimen de ingresos, egresos y distribuciones</span><span class="status-pill pill-v4">Acuerdo cerrado v4</span></td>
+                            <td>Disperso en el Antecedente 2° y la Cláusula 6ª-III. Sin cascada bancaria.</td>
+                            <td class="col-bim"><strong>Cláusula 10ª:</strong> cascada de prelación, reporte mensual, regla de insuficiencia, auditoría Big 4 y numeral 5 Bis con 3 alternativas pendientes.</td>
+                            <td class="cell-v4"><ul class="subcard-list">
                                     <li>Integra al <strong>Administrador</strong> en reportes mensuales y cobro de honorarios (4.c).</li>
                                     <li><strong>Cierra el numeral 5 Bis:</strong> confirma pago garantizado a A de <strong>$80,000 MXN (IVA incl.)</strong> por 12 meses desde el inicio de operaciones (notificado por A y B).</li>
                                     <li>Precisa que A entrega directamente a D su parte proporcional de dicho pago garantizado.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item" data-status="v4">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-header-left">
-                            <span class="badge-id">Bloque 08</span>
-                            <span class="accordion-title">Participación y derechos de las partes</span>
-                            <span class="status-pill pill-v4">Ajuste operativo v4</span>
-                        </div>
-                        <span class="accordion-chevron">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="subcards-grid">
-                            <div class="subcard"><div class="subcard-label">Bancrea (v3)</div><div class="subcard-value"><strong>Cláusulas 11ª y 12ª:</strong> error aritmético en m² de A (1,010 m²) y D (0 m²).</div></div>
-                            <div class="subcard"><div class="subcard-label">BIM base (v3)</div><div class="subcard-value"><strong>Cláusulas 11ª y 12ª:</strong> corrige m² (A: 969.60, D: 40.40) y añade derechos explícitos para C y D.</div></div>
-                            <div class="subcard subcard-full"><div class="subcard-label">Control de cambios (v4)</div>
-                                <ul class="subcard-list">
+                                </ul></td>
+                        </tr>
+                        <tr class="clause-row" data-status="v4">
+                            <td class="sticky-col"><span class="clause-name">Participación y derechos de las partes</span><span class="status-pill pill-v4">Ajuste operativo v4</span></td>
+                            <td><strong>Cláusulas 11ª y 12ª:</strong> error aritmético en m² de A (1,010 m²) y D (0 m²).</td>
+                            <td class="col-bim"><strong>Cláusulas 11ª y 12ª:</strong> corrige m² (A: 969.60, D: 40.40) y añade derechos explícitos para C y D.</td>
+                            <td class="cell-v4"><ul class="subcard-list">
                                     <li><strong>Cláusula 11ª:</strong> precisa que los m² adicionales corresponderán a <em>"cada Fideicomitente Fideicomisario"</em> en proporción a sus aportaciones adicionales.</li>
                                     <li><strong>Cláusula 12ª:</strong> condiciona la obligación directa de B de ingresar cobros y reportes a <em>"cuando no exista Contrato de Administración vigente"</em>.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item" data-status="v4">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-header-left">
-                            <span class="badge-id">Bloque 09</span>
-                            <span class="accordion-title">Reversión (voluntaria y por incumplimiento)</span>
-                            <span class="status-pill pill-v4">Negociación v4</span>
-                        </div>
-                        <span class="accordion-chevron">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="subcards-grid">
-                            <div class="subcard"><div class="subcard-label">Bancrea (v3)</div><div class="subcard-value"><strong>Cláusula 13ª:</strong> únicamente contempla reversión voluntaria unánime.</div></div>
-                            <div class="subcard"><div class="subcard-label">BIM base (v3)</div><div class="subcard-value"><strong>Cláusula 13ª:</strong> crea <strong>Reversión por Incumplimiento de B</strong> (7 causales, plazo 30/60 días, avalúo y oposición arbitral).</div></div>
-                            <div class="subcard subcard-full"><div class="subcard-label">Control de cambios (v4)</div>
-                                <ul class="subcard-list">
+                                </ul></td>
+                        </tr>
+                        <tr class="clause-row" data-status="v4">
+                            <td class="sticky-col"><span class="clause-name">Reversión (voluntaria y por incumplimiento)</span><span class="status-pill pill-v4">Negociación v4</span></td>
+                            <td><strong>Cláusula 13ª:</strong> únicamente contempla reversión voluntaria unánime.</td>
+                            <td class="col-bim"><strong>Cláusula 13ª:</strong> crea <strong>Reversión por Incumplimiento de B</strong> (7 causales, plazo 30/60 días, avalúo y oposición arbitral).</td>
+                            <td class="cell-v4"><ul class="subcard-list">
                                     <li>Fija el plazo de subsanación en <strong>60 días naturales</strong> (define la opción entre 30 y 60).</li>
                                     <li>Exime a B de las causales (d) y (e) si opera un <em>Administrador</em> tercero.</li>
                                     <li>Amplía la defensa de B: puede suspender la reversión acudiendo a <strong>cualquier MASC</strong> (mediación/arbitraje).</li>
                                     <li>Precisa <em>"avalúo comercial"</em> y elimina la deducción genérica de daños y perjuicios (iii).</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item" data-status="v4 alert">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-header-left">
-                            <span class="badge-id">Bloque 10</span>
-                            <span class="accordion-title">Comité Técnico y gobernanza</span>
-                            <span class="status-pill pill-alert">Punto 3</span>
-                        </div>
-                        <span class="accordion-chevron">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="subcards-grid">
-                            <div class="subcard"><div class="subcard-label">Bancrea (v3)</div><div class="subcard-value"><strong>Cláusula 14ª:</strong> B tiene 2 miembros y <strong>voto de calidad</strong> en empates.</div></div>
-                            <div class="subcard"><div class="subcard-label">BIM base (v3)</div><div class="subcard-value"><strong>Cláusula 14ª:</strong> elimina el voto de calidad; exige voto conjunto de A + B para mayoría simple; crea proceso de <em>Desacuerdo</em>.</div></div>
-                            <div class="subcard subcard-full"><div class="subcard-label">Control de cambios (v4)</div>
-                                <ul class="subcard-list">
+                                </ul></td>
+                        </tr>
+                        <tr class="clause-row" data-status="v4 alert">
+                            <td class="sticky-col"><span class="clause-name">Comité Técnico y gobernanza</span><span class="status-pill pill-alert">Punto 3</span></td>
+                            <td><strong>Cláusula 14ª:</strong> B tiene 2 miembros y <strong>voto de calidad</strong> en empates.</td>
+                            <td class="col-bim"><strong>Cláusula 14ª:</strong> elimina el voto de calidad; exige voto conjunto de A + B para mayoría simple; crea proceso de <em>Desacuerdo</em>.</td>
+                            <td class="cell-v4"><ul class="subcard-list">
                                     <li>Permite a B ceder 1 de sus 2 asientos a C (Cien Ladrillos) si así lo pactaron.</li>
                                     <li><strong>Cambio de equilibrio:</strong> restituye el <strong>voto de calidad a B</strong> en decisiones de mayoría simple y elimina el requisito de que la mayoría de 2 votos incluya siempre a A (mantiene unanimidad para venta de unidades, reversión y cambio de giro).</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item" data-status="same">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-header-left">
-                            <span class="badge-id">Bloque 11</span>
-                            <span class="accordion-title">Depositaria, inversiones y relación entre partes</span>
-                            <span class="status-pill pill-same">Sin cambios</span>
-                        </div>
-                        <span class="accordion-chevron">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="subcards-grid">
-                            <div class="subcard"><div class="subcard-label">Bancrea (v3)</div><div class="subcard-value"><strong>Cláusulas 7ª, 8ª, 9ª y 10ª:</strong> Depositaria ubicada antes de Fines; sin cláusula puente con el MoU.</div></div>
-                            <div class="subcard"><div class="subcard-label">BIM base (v3)</div><div class="subcard-value"><strong>Cláusulas 15ª a 18ª:</strong> reubica la Depositaria tras el Comité; añade la Cláusula 17ª (jerarquía Fideicomiso vs. MoU/Contrato Marco).</div></div>
-                            <div class="subcard subcard-full"><div class="subcard-label">Control de cambios (v4)</div><div class="subcard-value muted">Sin cambios en v4.</div></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item" data-status="same">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-header-left">
-                            <span class="badge-id">Bloque 12</span>
-                            <span class="accordion-title">Facultades, defensa, duración y fiscal</span>
-                            <span class="status-pill pill-same">Sin cambios</span>
-                        </div>
-                        <span class="accordion-chevron">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="subcards-grid">
-                            <div class="subcard"><div class="subcard-label">Bancrea (v3)</div><div class="subcard-value"><strong>Cláusulas 15ª, 17ª, 18ª, 21ª, 26ª, 29ª y 32ª:</strong> dispersas; sin regulación LFPIORPI ni seguros.</div></div>
-                            <div class="subcard"><div class="subcard-label">BIM base (v3)</div><div class="subcard-value"><strong>Cláusulas 19ª a 31ª:</strong> consolida responsabilidad, faculta mediación/consignación fiduciaria, añade bloques de LFPIORPI, seguros y título ejecutivo de honorarios.</div></div>
-                            <div class="subcard subcard-full"><div class="subcard-label">Control de cambios (v4)</div><div class="subcard-value muted">Sin cambios en v4.</div></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item" data-status="v4 alert">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-header-left">
-                            <span class="badge-id">Bloque 13</span>
-                            <span class="accordion-title">Transmisión de derechos y controversias</span>
-                            <span class="status-pill pill-alert">Punto 2</span>
-                        </div>
-                        <span class="accordion-chevron">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="subcards-grid">
-                            <div class="subcard"><div class="subcard-label">Bancrea (v3)</div><div class="subcard-value"><strong>Cláusulas 28ª y 25ª:</strong> cesión, Drag/Tag Along (65%) y arbitraje CAM (3 árbitros, sede Guadalajara).</div></div>
-                            <div class="subcard"><div class="subcard-label">BIM base (v3)</div><div class="subcard-value"><strong>Cláusulas 41ª y 42ª:</strong> mantiene la prohibición de gravar derechos (41ª-II) e integra arbitraje expedito para desacuerdos.</div></div>
-                            <div class="subcard subcard-full"><div class="subcard-label">Control de cambios (v4)</div>
-                                <ul class="subcard-list">
+                                </ul></td>
+                        </tr>
+                        <tr class="clause-row" data-status="same">
+                            <td class="sticky-col"><span class="clause-name">Depositaria, inversiones y relación entre partes</span><span class="status-pill pill-same">Sin cambios</span></td>
+                            <td><strong>Cláusulas 7ª, 8ª, 9ª y 10ª:</strong> Depositaria ubicada antes de Fines; sin cláusula puente con el MoU.</td>
+                            <td class="col-bim"><strong>Cláusulas 15ª a 18ª:</strong> reubica la Depositaria tras el Comité; añade la Cláusula 17ª (jerarquía Fideicomiso vs. MoU/Contrato Marco).</td>
+                            <td class="cell-v4 muted">Sin cambios en v4.</td>
+                        </tr>
+                        <tr class="clause-row" data-status="same">
+                            <td class="sticky-col"><span class="clause-name">Facultades, defensa, duración y fiscal</span><span class="status-pill pill-same">Sin cambios</span></td>
+                            <td><strong>Cláusulas 15ª, 17ª, 18ª, 21ª, 26ª, 29ª y 32ª:</strong> dispersas; sin regulación LFPIORPI ni seguros.</td>
+                            <td class="col-bim"><strong>Cláusulas 19ª a 31ª:</strong> consolida responsabilidad, faculta mediación/consignación fiduciaria, añade bloques de LFPIORPI, seguros y título ejecutivo de honorarios.</td>
+                            <td class="cell-v4 muted">Sin cambios en v4.</td>
+                        </tr>
+                        <tr class="clause-row" data-status="v4 alert">
+                            <td class="sticky-col"><span class="clause-name">Transmisión de derechos y controversias</span><span class="status-pill pill-alert">Punto 2</span></td>
+                            <td><strong>Cláusulas 28ª y 25ª:</strong> cesión, Drag/Tag Along (65%) y arbitraje CAM (3 árbitros, sede Guadalajara).</td>
+                            <td class="col-bim"><strong>Cláusulas 41ª y 42ª:</strong> mantiene la prohibición de gravar derechos (41ª-II) e integra arbitraje expedito para desacuerdos.</td>
+                            <td class="cell-v4"><ul class="subcard-list">
                                     <li><strong>Cláusula 41ª-II:</strong> sigue prohibiendo gravar derechos fideicomisarios (pendiente alinear con la Cláusula 8ª-4).</li>
                                     <li><strong>Cláusula 42ª:</strong> amplía la resolución de desacuerdos del Comité y la reversión a <strong>cualquier MASC previsto en la Ley General de MASC y el Código de Comercio</strong> (plazo de 90 días).</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="accordion-item" data-status="same">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-header-left">
-                            <span class="badge-id">Bloque 14</span>
-                            <span class="accordion-title">Operación bancaria, privacidad y jurisdicción</span>
-                            <span class="status-pill pill-same">Sin cambios</span>
-                        </div>
-                        <span class="accordion-chevron">▼</span>
-                    </button>
-                    <div class="accordion-body">
-                        <div class="subcards-grid">
-                            <div class="subcard"><div class="subcard-label">Bancrea (v3)</div><div class="subcard-value"><strong>Cláusulas 16ª, 19ª, 20ª, 22ª, 33ª a 40ª:</strong> estados de cuenta mensuales, liga a privacidad, jurisdicción en <strong>Jalisco</strong>.</div></div>
-                            <div class="subcard"><div class="subcard-label">BIM base (v3)</div><div class="subcard-value"><strong>Cláusulas 32ª a 40ª y 43ª a 50ª:</strong> sistema electrónico <em>SAFE</em>, informes trimestrales, Aviso de Privacidad transcrito, prohibición SIROC y jurisdicción en <strong>CDMX</strong>.</div></div>
-                            <div class="subcard subcard-full"><div class="subcard-label">Control de cambios (v4)</div><div class="subcard-value muted">Sin cambios en v4.</div></div>
-                        </div>
-                    </div>
-                </div>
-
+                                </ul></td>
+                        </tr>
+                        <tr class="clause-row" data-status="same">
+                            <td class="sticky-col"><span class="clause-name">Operación bancaria, privacidad y jurisdicción</span><span class="status-pill pill-same">Sin cambios</span></td>
+                            <td><strong>Cláusulas 16ª, 19ª, 20ª, 22ª, 33ª a 40ª:</strong> estados de cuenta mensuales, liga a privacidad, jurisdicción en <strong>Jalisco</strong>.</td>
+                            <td class="col-bim"><strong>Cláusulas 32ª a 40ª y 43ª a 50ª:</strong> sistema electrónico <em>SAFE</em>, informes trimestrales, Aviso de Privacidad transcrito, prohibición SIROC y jurisdicción en <strong>CDMX</strong>.</td>
+                            <td class="cell-v4 muted">Sin cambios en v4.</td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
+            <p class="table-footnote">En celular, deslice la tabla hacia los lados para ver todas las columnas.</p>
         </section>
 
         <!-- APARTADO 05: PUNTOS POR RESOLVER -->
@@ -696,61 +521,32 @@
 
     <script>
         (function () {
-            var items = Array.prototype.slice.call(document.querySelectorAll('.accordion-item'));
+            var rows = Array.prototype.slice.call(document.querySelectorAll('.clause-row'));
             var filterBtns = document.querySelectorAll('.filter-btn');
             var searchInput = document.getElementById('search-input');
             var emptyMsg = document.getElementById('empty-msg');
-            var toggleAllBtn = document.getElementById('toggle-all-btn');
             var currentFilter = 'all';
 
-            // Contadores automáticos de los filtros
-            function countOf(f) {
-                return items.filter(function (it) {
-                    return f === 'all' || (it.getAttribute('data-status') || '').split(' ').indexOf(f) !== -1;
-                }).length;
+            function has(row, f) {
+                return f === 'all' || (row.getAttribute('data-status') || '').split(' ').indexOf(f) !== -1;
             }
             document.querySelectorAll('[data-count]').forEach(function (el) {
-                el.textContent = countOf(el.getAttribute('data-count'));
+                var f = el.getAttribute('data-count');
+                el.textContent = rows.filter(function (r) { return has(r, f); }).length;
             });
-
-            function normalize(s) {
-                return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+            function normalize(t) {
+                return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
             }
-
-            function visibleItems() {
-                return items.filter(function (it) { return it.style.display !== 'none'; });
-            }
-
-            function updateToggleAllLabel() {
-                var anyOpen = visibleItems().some(function (it) { return it.classList.contains('open'); });
-                toggleAllBtn.textContent = anyOpen ? 'Colapsar todos' : 'Expandir todos';
-            }
-
             function applyFilters() {
                 var q = normalize(searchInput.value.trim());
                 var shown = 0;
-                items.forEach(function (it) {
-                    var status = (it.getAttribute('data-status') || '').split(' ');
-                    var okFilter = currentFilter === 'all' || status.indexOf(currentFilter) !== -1;
-                    var okSearch = q === '' || normalize(it.textContent).indexOf(q) !== -1;
-                    var show = okFilter && okSearch;
-                    it.style.display = show ? '' : 'none';
+                rows.forEach(function (r) {
+                    var show = has(r, currentFilter) && (q === '' || normalize(r.textContent).indexOf(q) !== -1);
+                    r.style.display = show ? '' : 'none';
                     if (show) shown++;
-                    if (q !== '' && show) it.classList.add('open');
                 });
                 emptyMsg.style.display = shown === 0 ? 'block' : 'none';
-                updateToggleAllLabel();
             }
-
-            items.forEach(function (it) {
-                var header = it.querySelector('.accordion-header');
-                header.addEventListener('click', function () {
-                    var isOpen = it.classList.toggle('open');
-                    header.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-                    updateToggleAllLabel();
-                });
-            });
-
             filterBtns.forEach(function (btn) {
                 btn.addEventListener('click', function () {
                     filterBtns.forEach(function (b) { b.classList.remove('active'); });
@@ -759,20 +555,7 @@
                     applyFilters();
                 });
             });
-
             searchInput.addEventListener('input', applyFilters);
-
-            toggleAllBtn.addEventListener('click', function () {
-                var vis = visibleItems();
-                var anyOpen = vis.some(function (it) { return it.classList.contains('open'); });
-                vis.forEach(function (it) {
-                    it.classList.toggle('open', !anyOpen);
-                    it.querySelector('.accordion-header').setAttribute('aria-expanded', !anyOpen ? 'true' : 'false');
-                });
-                updateToggleAllLabel();
-            });
-
-            updateToggleAllLabel();
         })();
     </script>
 </body>
