@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
     <title>Portal de Fichas Técnicas · Xarea | DOXUS</title>
+    <script src="assets/acceso.js?v=20261205a" data-pagina="portada"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -66,31 +67,9 @@
                 </div>
             </div>
 
-            <!--
-                PARA AGREGAR UNA FICHA NUEVA: copie un bloque <article class="ficha-card"> ... </article>,
-                cambie título, descripción, fecha, estatus y el enlace a fichas/<nombre-de-la-ficha>/
-                Las tarjetas se acomodan de 2 en 2.
-            -->
-            <div class="fichas-grid">
-
-                <article class="ficha-card">
-                    <span class="ficha-card-tag">Fideicomiso · Mérida</span>
-                    <h3 class="ficha-card-title">Torre GuardaBox: comparativa estructural del contrato de fideicomiso</h3>
-                    <p class="ficha-card-desc">Evolución del contrato entre Bancrea (v3), BIM (v3) y BIM con control de cambios (v4), y puntos por resolver antes de firma.</p>
-                    <div class="ficha-card-facts">
-                        <div class="ficha-fact">
-                            <span class="ficha-fact-label">Fecha</span>
-                            <span class="ficha-fact-value">4 dic 2026</span>
-                        </div>
-                        <div class="ficha-fact">
-                            <span class="ficha-fact-label">Estatus</span>
-                            <span class="ficha-fact-value">Borrador en negociación</span>
-                        </div>
-                    </div>
-                    <a class="btn-ficha" href="fichas/Fiso-MID/">Ver ficha →</a>
-                </article>
-
-            </div>
+            <!-- Las tarjetas se generan solas a partir de fichas.json (una por ficha, de 2 en 2). -->
+            <div class="fichas-grid" id="fichas-grid"></div>
+            <p class="empty-msg" id="fichas-msg">Cargando fichas…</p>
         </section>
     </main>
 
@@ -111,49 +90,55 @@
     </footer>
 
     <script>
+        /* Tarjetas de la portada: se arman leyendo fichas.json */
         (function () {
-            var VALID_PASS = 'XAREA';
-            var STORAGE_KEY = 'doxus_opel_xarea_acceso';
-            var lockScreen = document.getElementById('lock-screen');
-            var lockForm = document.getElementById('lock-form');
-            var lockInput = document.getElementById('lock-password');
-            var lockError = document.getElementById('lock-error');
+            var grid = document.getElementById('fichas-grid');
+            var msg = document.getElementById('fichas-msg');
+            var MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
 
-            function isUnlocked() {
-                try { return sessionStorage.getItem(STORAGE_KEY) === 'true'; } catch (e) { return false; }
+            function fechaCorta(iso) {
+                var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+                return m ? parseInt(m[3], 10) + ' ' + MESES[parseInt(m[2], 10) - 1] + ' ' + m[1] : (iso || '');
             }
-            function setUnlocked() {
-                try { sessionStorage.setItem(STORAGE_KEY, 'true'); } catch (e) { /* sin almacenamiento */ }
+            function el(tag, cls, texto) {
+                var n = document.createElement(tag);
+                if (cls) n.className = cls;
+                if (texto != null) n.textContent = texto;
+                return n;
             }
-            // Si el cliente venía de una ficha, lo regresamos a ella al entrar
-            function goToRequestedFicha() {
-                var m = /[?&]f=([a-z0-9\-]+)/i.exec(location.search);
-                if (m) { location.replace('fichas/' + m[1] + '/'); return true; }
-                return false;
+            function dato(etiqueta, valor) {
+                var f = el('div', 'ficha-fact');
+                f.appendChild(el('span', 'ficha-fact-label', etiqueta));
+                f.appendChild(el('span', 'ficha-fact-value', valor));
+                return f;
             }
-            function unlock() {
-                setUnlocked();
-                if (goToRequestedFicha()) return;
-                lockScreen.classList.add('unlocked');
+            function tarjeta(fi) {
+                var c = el('article', 'ficha-card');
+                c.appendChild(el('span', 'ficha-card-tag', fi.etiqueta));
+                c.appendChild(el('h3', 'ficha-card-title', fi.titulo));
+                if (fi.descripcion) c.appendChild(el('p', 'ficha-card-desc', fi.descripcion));
+                var datos = el('div', 'ficha-card-facts');
+                datos.appendChild(dato('Fecha', fechaCorta(fi.fecha)));
+                datos.appendChild(dato('Estatus', fi.estatus));
+                c.appendChild(datos);
+                var a = el('a', 'btn-ficha', 'Ver ficha →');
+                a.href = 'fichas/' + encodeURIComponent(fi.carpeta) + '/';
+                c.appendChild(a);
+                return c;
             }
 
-            if (isUnlocked()) {
-                unlock();
-            } else {
-                setTimeout(function () { try { lockInput.focus(); } catch (e) {} }, 50);
-            }
-
-            lockForm.addEventListener('submit', function (e) {
-                e.preventDefault();
-                if (lockInput.value.trim().toUpperCase() === VALID_PASS) {
-                    lockError.textContent = '';
-                    unlock();
-                } else {
-                    lockError.textContent = 'Clave incorrecta. Verifique la clave proporcionada.';
-                    lockInput.focus();
-                    lockInput.select();
-                }
-            });
+            fetch('fichas.json?v=' + Date.now(), { cache: 'no-store' })
+                .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+                .then(function (data) {
+                    var lista = (data && data.fichas) || [];
+                    lista.forEach(function (fi) { grid.appendChild(tarjeta(fi)); });
+                    if (lista.length) { msg.style.display = 'none'; }
+                    else { msg.textContent = 'Todavía no hay fichas publicadas.'; msg.style.display = 'block'; }
+                })
+                .catch(function () {
+                    msg.textContent = 'No se pudieron cargar las fichas. Recargue la página.';
+                    msg.style.display = 'block';
+                });
         })();
     </script>
 </body>
