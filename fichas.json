@@ -3,6 +3,8 @@
   "fichas": [
     {
       "carpeta": "Fiso-MID",
+      "tema": "Fideicomiso",
+      "lugar": "Mérida",
       "etiqueta": "Fideicomiso · Mérida",
       "titulo": "Torre GuardaBox: comparativa estructural del contrato de fideicomiso",
       "descripcion": "Evolución del contrato entre Bancrea (v3), BIM (v3) y BIM con control de cambios (v4), y puntos por resolver antes de firma.",
@@ -11,6 +13,8 @@
     },
     {
       "carpeta": "Fiso-PVR",
+      "tema": "Fideicomiso",
+      "lugar": "Puerto Vallarta",
       "etiqueta": "Fideicomiso · Puerto Vallarta",
       "titulo": "Puerto Vallarta Aeropuerto: revisión del proyecto de fideicomiso",
       "descripcion": "Qué cambió entre el proyecto recibido con el control de cambios del fiduciario (AVT) y la versión ajustada por DOXUS (APV), y qué falta antes de firma.",
