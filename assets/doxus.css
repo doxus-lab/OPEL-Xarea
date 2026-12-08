@@ -397,6 +397,7 @@ code.term {
 .clause-table .sticky-col { width: 19%; min-width: 170px; }
 .clause-table td { width: 27%; }
 .clause-name { display: block; font-weight: 800; color: var(--doxus-blue); margin-bottom: 0.45rem; line-height: 1.3; }
+.clause-ref { display: block; font-size: 0.74rem; font-weight: 600; color: var(--text-slate); margin: -0.2rem 0 0.55rem; line-height: 1.35; }
 .clause-table .cell-v4 { background-color: #fffaf0; width: 34%; }
 .clause-table .cell-v4-head { background-color: var(--doxus-blue); color: var(--doxus-yellow); }
 .clause-table td.muted { color: var(--text-slate); font-style: italic; }
