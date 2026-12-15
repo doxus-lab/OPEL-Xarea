@@ -207,7 +207,7 @@
                         if (sel[g].length && sel[g].indexOf(fi[g]) === -1) return false;
                     }
                     if (!t) return true;
-                    return norm([fi.titulo, fi.descripcion, fi.tema, fi.lugar, fi.estatus, fi.etiqueta].join(' ')).indexOf(t) !== -1;
+                    return norm([fi.titulo, fi.descripcion, fi.tema, fi.lugar, fi.estatus, fi.etiqueta, (fi.palabras || []).join(' ')].join(' ')).indexOf(t) !== -1;
                 });
                 var o = orden.value;
                 res.sort(function (a, b) {

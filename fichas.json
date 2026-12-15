@@ -20,6 +20,35 @@
       "descripcion": "Qué cambió entre el proyecto recibido con el control de cambios del fiduciario (AVT) y la versión ajustada por DOXUS (APV), y qué falta antes de firma.",
       "fecha": "2026-12-08",
       "estatus": "Borrador en negociación"
+    },
+    {
+      "carpeta": "Fiso-AVA",
+      "tema": "Fideicomiso",
+      "lugar": "AMG Guadalajara",
+      "etiqueta": "Fideicomiso · AMG Guadalajara",
+      "titulo": "Avenida Vallarta: comparativa de versiones del proyecto de fideicomiso",
+      "descripcion": "Qué cambió entre la versión del 18 de noviembre y la del 15 de diciembre (control de cambios de Bancrea): Comité Técnico, distribución de derechos, honorarios y pendientes antes de firma.",
+      "fecha": "2026-12-15",
+      "estatus": "Borrador en negociación",
+      "palabras": [
+        "Avenida Vallarta",
+        "fideicomiso",
+        "Bancrea",
+        "Inventia Capital",
+        "Cien Ladrillos",
+        "mini-bodegas",
+        "Zapopan",
+        "La Cofradía",
+        "comité técnico",
+        "voto de calidad",
+        "pago garantizado",
+        "rentas netas",
+        "depositaria",
+        "control de cambios",
+        "honorarios fiduciarios",
+        "ampliaciones",
+        "derecho al tanto"
+      ]
     }
   ]
 }
