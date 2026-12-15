@@ -26,8 +26,8 @@
       "tema": "Fideicomiso",
       "lugar": "AMG Guadalajara",
       "etiqueta": "Fideicomiso · AMG Guadalajara",
-      "titulo": "Avenida Vallarta: comparativa de versiones del proyecto de fideicomiso",
-      "descripcion": "Qué cambió entre la versión del 18 de noviembre y la del 15 de diciembre (control de cambios de Bancrea): Comité Técnico, distribución de derechos, honorarios y pendientes antes de firma.",
+      "titulo": "Avenida Vallarta: revisión del proyecto de fideicomiso",
+      "descripcion": "Qué cambió entre el proyecto con el control de cambios del fiduciario (Bancrea) y la versión 003 limpia del 15 de diciembre, y qué falta antes de enviarla.",
       "fecha": "2026-12-15",
       "estatus": "Borrador en negociación",
       "palabras": [
@@ -47,7 +47,9 @@
         "control de cambios",
         "honorarios fiduciarios",
         "ampliaciones",
-        "derecho al tanto"
+        "derecho al tanto",
+        "opción de compra",
+        "representante común"
       ]
     }
   ]
