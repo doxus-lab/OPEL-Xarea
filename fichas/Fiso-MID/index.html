@@ -10,6 +10,26 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../../assets/doxus.css?v=20261208b">
+    <style>
+        .clause-table.has-v5 { min-width: 1040px; }
+        .clause-table.has-v5 .sticky-col { width: 15%; }
+        .clause-table.has-v5 td { width: 20%; }
+        .clause-table.has-v5 .cell-v4 { width: 22%; }
+        .clause-table .cell-v5 { background-color: #f3f5f9; width: 23%; }
+        .clause-table .cell-v5-head { background-color: #3a4052; color: #fff; }
+        .pill-ok { background-color: #e3f1e6; color: #1f5130; }
+        .points-grid.v5 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1rem; }
+        .v5-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.55rem; }
+        .v5-list li { font-size: 0.88rem; line-height: 1.5; color: var(--text-charcoal); }
+        .v5-list li strong { color: var(--doxus-blue); }
+        .mark { display: inline-block; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; padding: 0.1rem 0.45rem; border-radius: 999px; margin-right: 0.35rem; vertical-align: 1px; white-space: nowrap; }
+        .mark-cc { background-color: var(--doxus-blue); color: var(--doxus-yellow); }
+        .mark-com { background-color: rgba(255, 188, 6, 0.25); color: var(--doxus-blue); }
+        .mark-pend { background-color: #fff3c4; color: #6b5200; border: 1px dashed #d9a700; }
+        .mark-del { background-color: #fbe3e6; color: #8a1f2d; }
+        .legend-row { display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; margin-top: 0.6rem; font-size: 0.85rem; color: var(--text-charcoal); }
+        @media (max-width: 640px) { .clause-table.has-v5 { min-width: 1040px; } }
+    </style>
 </head>
 <body>
 
@@ -29,8 +49,9 @@
                 <a href="#apartado-02">02. Arquitectura</a>
                 <a href="#apartado-03">03. Preliminares</a>
                 <a href="#apartado-04">04. Clausulado</a>
-                <a href="#apartado-05">05. Conclusiones</a>
-                <a href="#apartado-06">06. Documentos</a>
+                <a href="#apartado-05">05. Cambios 005</a>
+                <a href="#apartado-06">06. Conclusiones</a>
+                <a href="#apartado-07">07. Documentos</a>
             </nav>
         </div>
     </header>
@@ -44,12 +65,12 @@
             </div>
             <h1 class="hero-title">Comparativa estructural del contrato de fideicomiso</h1>
             <p class="hero-desc">
-                Cómo cambió el contrato del formato de Bancrea (v3) al de Banco Inmobiliario Mexicano (BIM, v3) y qué se ajustó en el control de cambios de la versión v4.
+                Cómo cambió el contrato del formato de Bancrea (v3) al de Banco Inmobiliario Mexicano (BIM, v3), qué se ajustó en la v4 y cómo respondió A en la versión 005.
             </p>
             <div class="hero-meta-strip">
                 <div class="meta-item">
                     <span class="meta-label">Emisión</span>
-                    <span class="meta-value">4 dic 2026</span>
+                    <span class="meta-value">16 dic 2026</span>
                 </div>
                 <div class="meta-item">
                     <span class="meta-label">Referencia</span>
@@ -57,7 +78,7 @@
                 </div>
                 <div class="meta-item">
                     <span class="meta-label">Estatus</span>
-                    <span class="meta-value">Borrador en negociación (v4)</span>
+                    <span class="meta-value">Borrador en negociación (005)</span>
                 </div>
             </div>
         </div>
@@ -74,7 +95,7 @@
                 </div>
                 <span class="section-tag">Apartado 01</span>
             </div>
-            <p class="section-intro">Se comparan tres borradores de trabajo, previos a la firma.</p>
+            <p class="section-intro">Se comparan cuatro borradores de trabajo, previos a la firma.</p>
 
             <div class="subcards-grid">
                 <div class="subcard">
@@ -87,11 +108,16 @@
                     <div class="subcard-title">Proyecto BIM base (v3)</div>
                     <div class="subcard-value">Modernización institucional: incorpora Cuenta de Cobranza fiduciaria, Glosario, prohibición de gravar y causales de reversión.</div>
                 </div>
-                <div class="subcard subcard-accent">
-                    <div class="subcard-label">Versión en revisión · control de cambios</div>
-                    <div class="subcard-title">Proyecto BIM editado (v4)</div>
+                <div class="subcard">
+                        <div class="subcard-label">Versión anterior · control de cambios</div>
+                        <div class="subcard-title">Proyecto BIM editado (v4)</div>
                     <div class="subcard-value">Ajustes operativos: habilita contratar a un Administrador operador, define el pago garantizado de $80,000 MXN y reajusta la gobernanza.</div>
                 </div>
+                    <div class="subcard subcard-accent">
+                        <div class="subcard-label">Versión en revisión · respuesta de A</div>
+                        <div class="subcard-title">Proyecto 005 (16 dic)</div>
+                        <div class="subcard-value">Control de cambios del asesor de A (8, 11 y 13 dic) sobre la versión que B envió el 7 dic, con comentarios al margen. Ver Apartado 05.</div>
+                    </div>
             </div>
 
             <div class="critical-note">
@@ -112,7 +138,7 @@
                 </div>
                 <div class="subcard">
                     <div class="subcard-label">Pendiente antes de firma</div>
-                    <div class="subcard-value">4 puntos detectados en el control de cambios (por ejemplo, armonizar el flujo de rentas del Administrador). Ver Apartado 05.</div>
+                        <div class="subcard-value">Las decisiones que deja abiertas la versión 005 están en el Apartado 06.</div>
                 </div>
             </div>
         </section>
@@ -134,7 +160,7 @@
                         <tr>
                             <th class="sticky-col">Elemento</th>
                             <th>Bancrea (v3)</th>
-                            <th class="col-bim">BIM (v3 / v4)</th>
+                            <th class="col-bim">BIM (v3 / v4 / 005)</th>
                             <th>Razón del cambio e impacto</th>
                         </tr>
                     </thead>
@@ -215,83 +241,91 @@
             <div class="card-header">
                 <div class="card-title-group">
                     <div class="title-accent-bar"></div>
-                    <h2 class="card-title">Clausulado y control de cambios (v4)</h2>
+                    <h2 class="card-title">Clausulado y control de cambios (v4 y 005)</h2>
                 </div>
                 <span class="section-tag">Apartado 04</span>
             </div>
-            <p class="section-intro">Detalle de cada bloque temático y clasificación de las ediciones realizadas en la versión v4.</p>
+            <p class="section-intro">Detalle de cada bloque temático: qué propuso la v4 y cómo quedó en la versión 005. La etiqueta de cada fila indica su estado actual.</p>
 
             <div class="toolbar">
                 <div class="filter-group" role="group" aria-label="Filtrar bloques">
                     <button type="button" class="filter-btn active" data-filter="all">Todos (<span data-count="all"></span>)</button>
                     <button type="button" class="filter-btn" data-filter="v4">Editados en v4 (<span data-count="v4"></span>)</button>
-                    <button type="button" class="filter-btn" data-filter="alert">Requieren armonización (<span data-count="alert"></span>)</button>
+                    <button type="button" class="filter-btn" data-filter="v5">Editados en 005 (<span data-count="v5"></span>)</button>
+                        <button type="button" class="filter-btn" data-filter="alert">Requieren decisión (<span data-count="alert"></span>)</button>
                 </div>
             </div>
             <input type="search" id="search-input" class="search-input" placeholder="Buscar tema (ej. Administrador, Comité, Reversión)…" aria-label="Buscar en el cuadro comparativo">
             <p class="empty-msg" id="empty-msg">No hay filas que coincidan con la búsqueda.</p>
 
             <div class="table-responsive clause-wrap">
-                <table class="matrix-table clause-table">
+                <table class="matrix-table clause-table has-v5">
                     <thead>
                         <tr>
                             <th class="sticky-col">Bloque / cláusulas</th>
                             <th>Doc. 1: Bancrea (v3)</th>
                             <th class="col-bim">Doc. 2: BIM base (v3)</th>
                             <th class="cell-v4-head">Control de cambios (v4) y criterio</th>
+                                <th class="cell-v5-head">Versión 005 (respuesta de A)</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <tr class="clause-row" data-status="v4">
-                            <td class="sticky-col"><span class="clause-name">Definiciones</span><span class="status-pill pill-v4">Ajuste operativo v4</span></td>
+                        <tr class="clause-row" data-status="v4 v5">
+                            <td class="sticky-col"><span class="clause-name">Definiciones</span><span class="status-pill pill-v4">Ajustado en 005</span></td>
                             <td class="muted">No existe cláusula de definiciones.</td>
                             <td class="col-bim"><strong>Cláusula 1ª:</strong> 26 términos definidos en orden alfabético.</td>
                             <td class="cell-v4"><ul class="subcard-list">
                                     <li><strong>Añade 2 términos:</strong> <code class="term">ADMINISTRADOR</code> (operador profesional) y <code class="term">CONTRATO DE ADMINISTRACIÓN</code>.</li>
                                     <li><strong>Modifica 4 términos:</strong> <em>Arrendatarios, Comisión por Operación, Contratos de Arrendamiento</em> y <em>Reporte Mensual</em> para integrar al Administrador.</li>
                                 </ul></td>
-                        </tr>
-                        <tr class="clause-row" data-status="v4">
-                            <td class="sticky-col"><span class="clause-name">Constitución y aportaciones</span><span class="status-pill pill-v4">Ajuste operativo v4</span></td>
+                                <td class="cell-v5">Acepta al <strong>Administrador</strong> con condiciones: B firma el Contrato de Administración a nombre propio (la Fiduciaria no es parte), con aprobación <strong>unánime</strong> del Comité, y B no queda liberada.</td>
+                            </tr>
+                        <tr class="clause-row" data-status="v4 v5">
+                            <td class="sticky-col"><span class="clause-name">Constitución y aportaciones</span><span class="status-pill pill-v4">Ajustado en 005</span></td>
                             <td><strong>Cláusulas 1ª y 2ª:</strong> aportación de inmueble, $10,000 y obra.</td>
                             <td class="col-bim"><strong>Cláusula 2ª:</strong> integra aceptación fiduciaria. Añade cesión de <em>Derechos de Cobro</em>, depósito de expedientes y pena del <strong>3% mensual</strong> por desvío de flujos.</td>
                             <td class="cell-v4"><ul class="subcard-list">
                                     <li>Extiende al <strong>Administrador</strong> la obligación de depositar en la Cuenta de Cobranza en un máximo de 2 días hábiles.</li>
                                     <li><strong>Ajuste de tasa moratoria:</strong> cambia la pena por depósito tardío del 3% mensual al <strong>interés legal vigente</strong>.</li>
                                 </ul></td>
-                        </tr>
-                        <tr class="clause-row" data-status="same">
-                            <td class="sticky-col"><span class="clause-name">Partes, fideicomisarios y sustitutos</span><span class="status-pill pill-same">Sin cambios sustantivos</span></td>
+                                <td class="cell-v5">Rechaza el interés legal: regresa la pena por depósito tardío al <strong>3% mensual</strong>.</td>
+                            </tr>
+                        <tr class="clause-row" data-status="v5">
+                            <td class="sticky-col"><span class="clause-name">Partes, fideicomisarios y sustitutos</span><span class="status-pill pill-v4">Ajustado en 005</span></td>
                             <td><strong>Cláusulas 3ª y 4ª:</strong> designa fideicomisarios y sustitutos antes de definir formalmente a las Partes.</td>
                             <td class="col-bim"><strong>Cláusulas 3ª, 4ª y 5ª:</strong> ordena lógicamente (Partes → Designación → Sustitutos en cláusula autónoma).</td>
                             <td class="cell-v4 muted">Sin cambios sustantivos en v4 (solo ajuste de formato en la Cláusula 5ª).</td>
-                        </tr>
+                                <td class="cell-v5">Sustitutos de A y de D al 100% y corrección del domicilio de D. Sigue abierto si C comparece como parte.</td>
+                            </tr>
                         <tr class="clause-row" data-status="same">
                             <td class="sticky-col"><span class="clause-name">Validez de títulos y patrimonio</span><span class="status-pill pill-same">Sin cambios</span></td>
                             <td><strong>Cláusula 5ª (Patrimonio):</strong> excluye flujos de rentas del patrimonio fideicomitido.</td>
                             <td class="col-bim"><strong>Cláusulas 6ª y 7ª:</strong> eleva la validez de títulos a cláusula propia e integra <em>Derechos de Cobro</em> al patrimonio.</td>
                             <td class="cell-v4 muted">Sin cambios en v4.</td>
-                        </tr>
-                        <tr class="clause-row" data-status="v4 alert">
-                            <td class="sticky-col"><span class="clause-name">Prohibición de gravar el patrimonio</span><span class="status-pill pill-alert">Requiere armonización</span></td>
+                                <td class="cell-v5 muted">Sin cambios en 005.</td>
+                            </tr>
+                        <tr class="clause-row" data-status="v4 v5">
+                            <td class="sticky-col"><span class="clause-name">Prohibición de gravar el patrimonio</span><span class="status-pill pill-ok">Armonizado en 005</span></td>
                             <td>Menciones dispersas en las Cláusulas 7ª y 28ª.</td>
                             <td class="col-bim"><strong>Cláusula 8ª:</strong> blindaje expreso. Prohíbe hipotecar el inmueble y también prohíbe gravar derechos fideicomisarios (numeral 4).</td>
                             <td class="cell-v4"><ul class="subcard-list">
                                     <li><strong>Inmueble blindado:</strong> se mantiene intacta la prohibición absoluta de hipotecar o gravar el terreno y las bodegas.</li>
                                     <li><strong>Detalle a armonizar:</strong> el numeral 4 se editó para permitir gravar <em>derechos fideicomisarios</em> conforme a la Cláusula 41ª, pero la 41ª-II sigue prohibiéndolo. Además, se duplicaron por error los párrafos 6 y 7.</li>
                                 </ul></td>
-                        </tr>
-                        <tr class="clause-row" data-status="v4 alert">
-                            <td class="sticky-col"><span class="clause-name">Fines del fideicomiso</span><span class="status-pill pill-alert">Requiere armonización</span></td>
+                                <td class="cell-v5">Cada fideicomisario puede gravar sus derechos, bajo su responsabilidad y hasta su participación, con <strong>unanimidad</strong> del Comité y sujeto al derecho del tanto. La 41ª-II ya coincide y desaparecen los párrafos duplicados.</td>
+                            </tr>
+                        <tr class="clause-row" data-status="v4 v5">
+                            <td class="sticky-col"><span class="clause-name">Fines del fideicomiso</span><span class="status-pill pill-ok">Armonizado en 005</span></td>
                             <td><strong>Cláusula 6ª:</strong> dividida en 3 apartados (Generales, Inmueble, Dinero).</td>
                             <td class="col-bim"><strong>Cláusula 9ª:</strong> lista numerada (1 al 14). Mandato sin representación a B; las rentas entran a la <em>Cuenta de Cobranza</em>.</td>
                             <td class="cell-v4"><ul class="subcard-list">
                                     <li><strong>Numeral 5:</strong> habilita contratar al <em>Administrador</em> e incluye espacios comerciales y publicitarios.</li>
                                     <li><strong>Detalle a armonizar:</strong> la nueva redacción indica que el Administrador cobrará las rentas directamente sin que pasen por la Fiduciaria, lo cual debe empatarse con la Cláusula 10ª (Cuenta de Cobranza).</li>
                                 </ul></td>
-                        </tr>
-                        <tr class="clause-row" data-status="v4">
-                            <td class="sticky-col"><span class="clause-name">Régimen de ingresos, egresos y distribuciones</span><span class="status-pill pill-v4">Acuerdo cerrado v4</span></td>
+                                <td class="cell-v5">La Fiduciaria autoriza a B a arrendar a nombre propio; B lo ejerce por conducto del Administrador y todo ingreso va a la <strong>Cuenta de Cobranza</strong>. Nuevo: la venta de unidades a terceros exige avalúo independiente y <strong>conformidad escrita de A</strong>.</td>
+                            </tr>
+                        <tr class="clause-row" data-status="v4 v5">
+                            <td class="sticky-col"><span class="clause-name">Régimen de ingresos, egresos y distribuciones</span><span class="status-pill pill-v4">Ajustado en 005</span></td>
                             <td>Disperso en el Antecedente 2° y la Cláusula 6ª-III. Sin cascada bancaria.</td>
                             <td class="col-bim"><strong>Cláusula 10ª:</strong> cascada de prelación, reporte mensual, regla de insuficiencia, auditoría Big 4 y numeral 5 Bis con 3 alternativas pendientes.</td>
                             <td class="cell-v4"><ul class="subcard-list">
@@ -299,18 +333,20 @@
                                     <li><strong>Cierra el numeral 5 Bis:</strong> confirma pago garantizado a A de <strong>$80,000 MXN (IVA incl.)</strong> por 12 meses desde el inicio de operaciones (notificado por A y B).</li>
                                     <li>Precisa que A entrega directamente a D su parte proporcional de dicho pago garantizado.</li>
                                 </ul></td>
-                        </tr>
-                        <tr class="clause-row" data-status="v4">
-                            <td class="sticky-col"><span class="clause-name">Participación y derechos de las partes</span><span class="status-pill pill-v4">Ajuste operativo v4</span></td>
+                                <td class="cell-v5">Elimina el <strong>numeral 5 Bis</strong> por duplicar el pago garantizado; la Fiduciaria paga directo a D $3,200 de los $80,000. Una sola comisión por operación, cada fideicomisario designa su cuenta y el auditor ya no tiene que ser Big 4.</td>
+                            </tr>
+                        <tr class="clause-row" data-status="v4 v5 alert">
+                            <td class="sticky-col"><span class="clause-name">Participación y derechos de las partes</span><span class="status-pill pill-alert">Confirmar cifras</span></td>
                             <td><strong>Cláusulas 11ª y 12ª:</strong> error aritmético en m² de A (1,010 m²) y D (0 m²).</td>
                             <td class="col-bim"><strong>Cláusulas 11ª y 12ª:</strong> corrige m² (A: 969.60, D: 40.40) y añade derechos explícitos para C y D.</td>
                             <td class="cell-v4"><ul class="subcard-list">
                                     <li><strong>Cláusula 11ª:</strong> precisa que los m² adicionales corresponderán a <em>"cada Fideicomitente Fideicomisario"</em> en proporción a sus aportaciones adicionales.</li>
                                     <li><strong>Cláusula 12ª:</strong> condiciona la obligación directa de B de ingresar cobros y reportes a <em>"cuando no exista Contrato de Administración vigente"</em>.</li>
                                 </ul></td>
-                        </tr>
-                        <tr class="clause-row" data-status="v4">
-                            <td class="sticky-col"><span class="clause-name">Reversión (voluntaria y por incumplimiento)</span><span class="status-pill pill-v4">Negociación v4</span></td>
+                                <td class="cell-v5">La tabla suma 100%: <strong>B 27%</strong> (1,090.80 m²) y <strong>C 48%</strong> (1,939.20 m²). A (24%) y D (1%) no se diluyen; los m² adicionales se ajustan solo entre B y C. Las obligaciones de B son indelegables y responde solidariamente con el Administrador.</td>
+                            </tr>
+                        <tr class="clause-row" data-status="v4 v5 alert">
+                            <td class="sticky-col"><span class="clause-name">Reversión (voluntaria y por incumplimiento)</span><span class="status-pill pill-alert">Decisión de B</span></td>
                             <td><strong>Cláusula 13ª:</strong> únicamente contempla reversión voluntaria unánime.</td>
                             <td class="col-bim"><strong>Cláusula 13ª:</strong> crea <strong>Reversión por Incumplimiento de B</strong> (7 causales, plazo 30/60 días, avalúo y oposición arbitral).</td>
                             <td class="cell-v4"><ul class="subcard-list">
@@ -319,82 +355,293 @@
                                     <li>Amplía la defensa de B: puede suspender la reversión acudiendo a <strong>cualquier MASC</strong> (mediación/arbitraje).</li>
                                     <li>Precisa <em>"avalúo comercial"</em> y elimina la deducción genérica de daños y perjuicios (iii).</li>
                                 </ul></td>
-                        </tr>
-                        <tr class="clause-row" data-status="v4 alert">
-                            <td class="sticky-col"><span class="clause-name">Comité Técnico y gobernanza</span><span class="status-pill pill-alert">Decisión comercial</span></td>
+                                <td class="cell-v5">Quita la excepción por Administrador en (d) y (e). Propone <strong>penas escalonadas</strong> (nuevo 2 Bis): en (c), (d) y (e) solo hay reversión si B no paga la pena o reincide en 12 meses. Regresa al arbitraje y propone que la compensación a B no condicione la reversión.</td>
+                            </tr>
+                        <tr class="clause-row" data-status="v4 v5 alert">
+                            <td class="sticky-col"><span class="clause-name">Comité Técnico y gobernanza</span><span class="status-pill pill-alert">Decisión de B</span></td>
                             <td><strong>Cláusula 14ª:</strong> B tiene 2 miembros y <strong>voto de calidad</strong> en empates.</td>
                             <td class="col-bim"><strong>Cláusula 14ª:</strong> elimina el voto de calidad; exige voto conjunto de A + B para mayoría simple; crea proceso de <em>Desacuerdo</em>.</td>
                             <td class="cell-v4"><ul class="subcard-list">
                                     <li>Permite a B ceder 1 de sus 2 asientos a C (Cien Ladrillos) si así lo pactaron.</li>
                                     <li><strong>Cambio de equilibrio:</strong> restituye el <strong>voto de calidad a B</strong> en decisiones de mayoría simple y elimina el requisito de que la mayoría de 2 votos incluya siempre a A (mantiene unanimidad para venta de unidades, reversión y cambio de giro).</li>
                                 </ul></td>
-                        </tr>
-                        <tr class="clause-row" data-status="same">
-                            <td class="sticky-col"><span class="clause-name">Depositaria, inversiones y relación entre partes</span><span class="status-pill pill-same">Sin cambios</span></td>
+                                <td class="cell-v5"><strong>No acepta el voto de calidad.</strong> A cambio, la mayoría ya no exige el voto de A, pero sube a unanimidad dilución, presupuesto, comisión, cesiones a terceros y Administrador. Ni la mediación ni el arbitraje suplen el voto de A en esos asuntos.</td>
+                            </tr>
+                        <tr class="clause-row" data-status="v5">
+                            <td class="sticky-col"><span class="clause-name">Depositaria, inversiones y relación entre partes</span><span class="status-pill pill-v4">Ajustado en 005</span></td>
                             <td><strong>Cláusulas 7ª, 8ª, 9ª y 10ª:</strong> Depositaria ubicada antes de Fines; sin cláusula puente con el MoU.</td>
                             <td class="col-bim"><strong>Cláusulas 15ª a 18ª:</strong> reubica la Depositaria tras el Comité; añade la Cláusula 17ª (jerarquía Fideicomiso vs. MoU/Contrato Marco).</td>
                             <td class="cell-v4 muted">Sin cambios en v4.</td>
-                        </tr>
-                        <tr class="clause-row" data-status="same">
-                            <td class="sticky-col"><span class="clause-name">Facultades, defensa, duración y fiscal</span><span class="status-pill pill-same">Sin cambios</span></td>
+                                <td class="cell-v5">En la 18ª, A responde personalmente y saca en paz y a salvo a las partes si se hacen valer las condiciones de la compra de 1998 (atiende la observación de DOXUS).</td>
+                            </tr>
+                        <tr class="clause-row" data-status="v5">
+                            <td class="sticky-col"><span class="clause-name">Facultades, defensa, duración y fiscal</span><span class="status-pill pill-v4">Ajustado en 005</span></td>
                             <td><strong>Cláusulas 15ª, 17ª, 18ª, 21ª, 26ª, 29ª y 32ª:</strong> dispersas; sin regulación LFPIORPI ni seguros.</td>
                             <td class="col-bim"><strong>Cláusulas 19ª a 31ª:</strong> consolida responsabilidad, faculta mediación/consignación fiduciaria, añade bloques de LFPIORPI, seguros y título ejecutivo de honorarios.</td>
                             <td class="cell-v4 muted">Sin cambios en v4.</td>
-                        </tr>
-                        <tr class="clause-row" data-status="v4 alert">
-                            <td class="sticky-col"><span class="clause-name">Transmisión de derechos y controversias</span><span class="status-pill pill-alert">Requiere armonización</span></td>
+                                <td class="cell-v5">Seguros (28ª): agrega seguro de obra todo riesgo durante la construcción y a la Fiduciaria como beneficiaria preferente. Corrección menor en la 27ª.</td>
+                            </tr>
+                        <tr class="clause-row" data-status="v4 v5">
+                            <td class="sticky-col"><span class="clause-name">Transmisión de derechos y controversias</span><span class="status-pill pill-v4">Ajustado en 005</span></td>
                             <td><strong>Cláusulas 28ª y 25ª:</strong> cesión, Drag/Tag Along (65%) y arbitraje CAM (3 árbitros, sede Guadalajara).</td>
                             <td class="col-bim"><strong>Cláusulas 41ª y 42ª:</strong> mantiene la prohibición de gravar derechos (41ª-II) e integra arbitraje expedito para desacuerdos.</td>
                             <td class="cell-v4"><ul class="subcard-list">
                                     <li><strong>Cláusula 41ª-II:</strong> sigue prohibiendo gravar derechos fideicomisarios (pendiente alinear con la Cláusula 8ª-4).</li>
                                     <li><strong>Cláusula 42ª:</strong> amplía la resolución de desacuerdos del Comité y la reversión a <strong>cualquier MASC previsto en la Ley General de MASC y el Código de Comercio</strong> (plazo de 90 días).</li>
                                 </ul></td>
-                        </tr>
+                                <td class="cell-v5">Elimina el <strong>drag along</strong> (B y C suman 75%); el tag along baja a más del 50%; no se admiten adherentes. Arbitraje con árbitro único, procedimiento expedito y <strong>sede en Mérida</strong>; mediación previa opcional.</td>
+                            </tr>
                         <tr class="clause-row" data-status="same">
                             <td class="sticky-col"><span class="clause-name">Operación bancaria, privacidad y jurisdicción</span><span class="status-pill pill-same">Sin cambios</span></td>
                             <td><strong>Cláusulas 16ª, 19ª, 20ª, 22ª, 33ª a 40ª:</strong> estados de cuenta mensuales, liga a privacidad, jurisdicción en <strong>Jalisco</strong>.</td>
                             <td class="col-bim"><strong>Cláusulas 32ª a 40ª y 43ª a 50ª:</strong> sistema electrónico <em>SAFE</em>, informes trimestrales, Aviso de Privacidad transcrito, prohibición SIROC y jurisdicción en <strong>CDMX</strong>.</td>
                             <td class="cell-v4 muted">Sin cambios en v4.</td>
-                        </tr>
+                                <td class="cell-v5 muted">Sin cambios en 005.</td>
+                            </tr>
                     </tbody>
                 </table>
             </div>
             <p class="table-footnote">En celular, deslice la tabla hacia los lados para ver todas las columnas.</p>
         </section>
 
-        <!-- APARTADO 05: CONCLUSIONES -->
+        <!-- APARTADO 05: CAMBIOS DE LA VERSIÓN 005 -->
         <section class="card-presentation" id="apartado-05">
+            <div class="card-header">
+                <div class="card-title-group">
+                    <div class="title-accent-bar"></div>
+                    <h2 class="card-title">Dónde están los ajustes de la versión 005</h2>
+                </div>
+                <span class="section-tag">Apartado 05</span>
+            </div>
+            <p class="section-intro">Ubicación, cláusula por cláusula, de cada ajuste que el asesor de A marcó en la versión 005 sobre la versión que B envió el 7 de diciembre.</p>
+
+            <div class="critical-note">
+                <div class="critical-note-title">Cómo leer el archivo 005</div>
+                <p class="critical-note-text">
+                    El archivo trae <strong>control de cambios</strong> del asesor de A con fechas 8, 11 y 13 de diciembre y <strong>22 comentarios nuevos</strong> al margen que explican cada ajuste. Además usa sombreados: <strong>rosa</strong> para los cambios que hizo B el 7 de diciembre, <strong>verde</strong> para propuestas de redacción por decidir y <strong>amarillo</strong> para datos pendientes. Siguen abiertos 45 comentarios de pendientes anteriores (datos, anexos y confirmaciones).
+                </p>
+                <div class="legend-row">
+                    <span><span class="mark mark-cc">Control de cambios</span>texto agregado o modificado</span>
+                    <span><span class="mark mark-del">Eliminado</span>texto suprimido</span>
+                    <span><span class="mark mark-com">Comentario</span>explicación de A al margen</span>
+                    <span><span class="mark mark-pend">Pendiente</span>dato o decisión abierta</span>
+                </div>
+            </div>
+
+            <div class="points-grid v5" style="margin-top:1.25rem">
+                    <div class="point-card">
+                        <div class="point-head">
+                            <div class="point-title-group">
+                                <span class="step-number">01</span>
+                                <span class="point-title">Antecedentes y declaraciones</span>
+                            </div>
+                        </div>
+                        <div class="point-ref">Antecedentes 3° Bis, 4°, 6° y 8° · Declaraciones I-h y IV-a</div>
+                        <ul class="v5-list">
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>3° Bis:</strong> A manifiesta que las condiciones de la compra de 1998 están superadas (escritura inscrita sin reserva, más de 28 años sin reclamo, ley abrogada y uso de bodegas y comercial). Responde a la observación de DOXUS.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>Declaración I-h (ix):</strong> repite esa manifestación como declaración de A.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>4°:</strong> A declara que el predio no tiene toma de agua; se elimina la constancia de no adeudo.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>6°:</strong> fija en 48% los derechos de C. <strong>8°:</strong> las aportaciones futuras de B no diluyen a A ni a D.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>Declaración IV-a:</strong> corrige el domicilio de D.</li>
+                                <li><span class="mark mark-pend">Pendiente</span>Datos de la división del predio, nueva cédula catastral, folio registral, fecha del Contrato Marco y objeto social de B (a cargo de A, B y Notaría).</li>
+                        </ul>
+                    </div>
+                    <div class="point-card">
+                        <div class="point-head">
+                            <div class="point-title-group">
+                                <span class="step-number">02</span>
+                                <span class="point-title">Cláusula 1ª · Definiciones</span>
+                            </div>
+                        </div>
+                        <div class="point-ref">Administrador, Contrato de Administración, Comisión por Operación</div>
+                        <ul class="v5-list">
+                                <li><span class="mark mark-cc">Control de cambios</span>El Contrato de Administración lo firma B a nombre propio, con aprobación <strong>unánime</strong> del Comité sobre la persona y los términos. La Fiduciaria no es parte y B no queda liberada.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span>La comisión por operación la cobra B o, en su caso, el Administrador.</li>
+                                <li><span class="mark mark-com">Comentario</span>A acepta a Rentarea Gamma como Administrador con esas cuatro condiciones.</li>
+                        </ul>
+                    </div>
+                    <div class="point-card">
+                        <div class="point-head">
+                            <div class="point-title-group">
+                                <span class="step-number">03</span>
+                                <span class="point-title">Cláusula 2ª · Constitución</span>
+                            </div>
+                        </div>
+                        <div class="point-ref">Párrafo de depósito en la Cuenta de Cobranza</div>
+                        <ul class="v5-list">
+                                <li><span class="mark mark-cc">Control de cambios</span>Regresa la pena por depósito tardío del interés legal al <strong>3% mensual</strong>.</li>
+                                <li><span class="mark mark-com">Comentario</span>A considera que el interés legal (6% o 9% anual) no desincentiva retener recursos; dice que la tasa es negociable, pero debe ser disuasiva.</li>
+                        </ul>
+                    </div>
+                    <div class="point-card">
+                        <div class="point-head">
+                            <div class="point-title-group">
+                                <span class="step-number">04</span>
+                                <span class="point-title">Cláusula 5ª · Sustitutos</span>
+                            </div>
+                        </div>
+                        <div class="point-ref">Sustitutos de A y de D</div>
+                        <ul class="v5-list">
+                                <li><span class="mark mark-cc">Control de cambios</span>Ambos sustitutos se designan al 100%. D cambia a su sustituto (comentario marcado como resuelto el 14 dic).</li>
+                        </ul>
+                    </div>
+                    <div class="point-card">
+                        <div class="point-head">
+                            <div class="point-title-group">
+                                <span class="step-number">05</span>
+                                <span class="point-title">Cláusula 8ª · Prohibición de gravar</span>
+                            </div>
+                        </div>
+                        <div class="point-ref">Numeral 4</div>
+                        <ul class="v5-list">
+                                <li><span class="mark mark-cc">Control de cambios</span>Cada fideicomisario puede gravar sus derechos bajo su responsabilidad, hasta su participación, con unanimidad del Comité y sujeto al derecho del tanto.</li>
+                                <li><span class="mark mark-com">Comentario</span>Atiende la observación de DOXUS y lo armoniza con la 41ª-II.</li>
+                        </ul>
+                    </div>
+                    <div class="point-card">
+                        <div class="point-head">
+                            <div class="point-title-group">
+                                <span class="step-number">06</span>
+                                <span class="point-title">Cláusula 9ª · Fines</span>
+                            </div>
+                        </div>
+                        <div class="point-ref">Numerales 5, 5(d) y 7</div>
+                        <ul class="v5-list">
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>5:</strong> la Fiduciaria autoriza a B (depositaria y operadora) a arrendar a nombre propio por cuenta del fideicomiso; B lo ejerce por conducto del Administrador. Si no hay contrato de administración, B opera directamente y propone un nuevo Administrador en [60] días.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>5(d):</strong> B y el Administrador responden frente a los arrendatarios.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>7:</strong> la venta de unidades a terceros requiere avalúo independiente y conformidad escrita de A; el precio no puede ser menor al avalúo.</li>
+                                <li><span class="mark mark-pend">Pendiente</span>Plazo máximo de los arrendamientos sin aprobación del Comité.</li>
+                        </ul>
+                    </div>
+                    <div class="point-card">
+                        <div class="point-head">
+                            <div class="point-title-group">
+                                <span class="step-number">07</span>
+                                <span class="point-title">Cláusula 10ª · Ingresos y distribuciones</span>
+                            </div>
+                        </div>
+                        <div class="point-ref">Numerales 4(c), 4(d), 4(e), 5 Bis, 6 y 8</div>
+                        <ul class="v5-list">
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>4(c):</strong> una sola comisión por operación, sea de B o del Administrador.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>4(e):</strong> la Fiduciaria entrega directamente $76,800 a A y $3,200 a D de la cantidad mínima garantizada. Responde a la pregunta de DOXUS sobre el 1% de D.</li>
+                                <li><span class="mark mark-del">Eliminado</span><strong>5 Bis:</strong> se elimina por duplicar el pago garantizado de $80,000 con reglas distintas.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>6:</strong> cada fideicomisario designa su propia cuenta (antes, el Comité). <strong>8:</strong> el auditor lo propone quien ordena la auditoría, sin limitarlo a Big 4.</li>
+                                <li><span class="mark mark-pend">Pendiente</span><strong>4(d):</strong> monto o regla de la reserva de operación y mantenimiento (comentario del 11 dic).</li>
+                        </ul>
+                    </div>
+                    <div class="point-card">
+                        <div class="point-head">
+                            <div class="point-title-group">
+                                <span class="step-number">08</span>
+                                <span class="point-title">Cláusulas 11ª y 12ª · Participación y obligaciones</span>
+                            </div>
+                        </div>
+                        <div class="point-ref">Tabla de porcentajes, párrafo de m² adicionales y 12ª-II (6) y (11)</div>
+                        <ul class="v5-list">
+                                <li><span class="mark mark-cc">Control de cambios</span>Tabla: B 27% (1,090.80 m²) y C 48% (1,939.20 m²); total 100%.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span>A (24%) y D (1%) no se diluyen; los m² adicionales se ajustan solo entre B y C.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>12ª-II:</strong> B entrega reportes y deposita rentas directamente o por conducto del Administrador; sus obligaciones son indelegables y responde solidariamente con él.</li>
+                                <li><span class="mark mark-pend">Pendiente</span>A pide confirmar las cifras de B y C.</li>
+                        </ul>
+                    </div>
+                    <div class="point-card">
+                        <div class="point-head">
+                            <div class="point-title-group">
+                                <span class="step-number">09</span>
+                                <span class="point-title">Cláusula 13ª · Reversión</span>
+                            </div>
+                        </div>
+                        <div class="point-ref">Numerales 1(c) a 1(e), 2 Bis, 3, 4 y 5(iii)</div>
+                        <ul class="v5-list">
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>1(d) y 1(e):</strong> se quita la salvedad «cuando no exista Contrato de Administración»: B responde también por el Administrador.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>2 Bis (nuevo):</strong> en (c), (d) y (e) primero hay una pena para A y D; la reversión solo procede si B no paga o reincide en [12] meses. (a), (b), (f) y (g) revierten directo.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>4:</strong> la oposición de B se tramita por arbitraje, no por cualquier MASC.</li>
+                                <li><span class="mark mark-com">Comentario</span>Responde a LEGAL XAREA, que pidió eliminar las causas (c) a (g): A propone esta solución intermedia.</li>
+                                <li><span class="mark mark-pend">Pendiente</span>Montos de la pena del 2 Bis y propuesta de A (11 dic) de que la compensación a B en 5(iii) no condicione la reversión.</li>
+                        </ul>
+                    </div>
+                    <div class="point-card">
+                        <div class="point-head">
+                            <div class="point-title-group">
+                                <span class="step-number">10</span>
+                                <span class="point-title">Cláusula 14ª · Comité Técnico</span>
+                            </div>
+                        </div>
+                        <div class="point-ref">Fracciones I-a, II-e, II-g, III-1, III-2 y III-3</div>
+                        <ul class="v5-list">
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>I-a:</strong> B puede ceder un asiento a C conforme al Contrato Marco; se nombran los miembros de A.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>II-e:</strong> ningún miembro tiene voto de calidad; mediación y arbitraje no suplen el voto de A en asuntos reservados.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>II-g:</strong> sin la firma del miembro de A no vale una resolución fuera de sesión cuando su voto es necesario.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>III-1 (h) a (l):</strong> pasan a unanimidad dilución, presupuesto, comisión por operación, cesiones a terceros y Administrador. <strong>III-2</strong> se reordena.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>III-3:</strong> la operación ordinaria excluye actos de dominio, gravámenes y contratos de promesa.</li>
+                                <li><span class="mark mark-com">Comentario</span>A no acepta el voto de calidad; a cambio, la mayoría ya no requiere el voto de A (atiende la recomendación de DOXUS).</li>
+                        </ul>
+                    </div>
+                    <div class="point-card">
+                        <div class="point-head">
+                            <div class="point-title-group">
+                                <span class="step-number">11</span>
+                                <span class="point-title">Cláusulas 18ª, 27ª, 28ª, 32ª y 40ª</span>
+                            </div>
+                        </div>
+                        <div class="point-ref">Evicción, fiscal, seguros, domicilios e instrucciones</div>
+                        <ul class="v5-list">
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>18ª:</strong> A responde personalmente si se hacen valer las condiciones de la compra de 1998 (comentario del 11 dic). Falta que la Notaría confirme que no impiden la aportación.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>28ª:</strong> seguro de obra todo riesgo y Fiduciaria como beneficiaria preferente. <strong>27ª:</strong> corrección de redacción.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>32ª:</strong> domicilio de D. <strong>40ª:</strong> espacios por llenar.</li>
+                        </ul>
+                    </div>
+                    <div class="point-card">
+                        <div class="point-head">
+                            <div class="point-title-group">
+                                <span class="step-number">12</span>
+                                <span class="point-title">Cláusulas 41ª y 42ª · Transmisión y controversias</span>
+                            </div>
+                        </div>
+                        <div class="point-ref">41ª I-2, I-5, II a VI · 42ª</div>
+                        <ul class="v5-list">
+                                <li><span class="mark mark-del">Eliminado</span><strong>41ª-III:</strong> se elimina el drag along y se sustituye por la exclusión expresa del arrastre.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>41ª-IV:</strong> tag along con más del 50%. <strong>41ª-II:</strong> remite a la 8ª-4. <strong>41ª-VI (nuevo):</strong> no se admiten adherentes. <strong>41ª-I-5:</strong> la cesión no requiere convenio modificatorio.</li>
+                                <li><span class="mark mark-cc">Control de cambios</span><strong>42ª:</strong> árbitro único, procedimiento expedito del Centro de Arbitraje de México o [90] días, sede en Mérida; mediación previa opcional.</li>
+                                <li><span class="mark mark-pend">Pendiente</span>Umbral del tag along y sede del arbitraje, a confirmar por todas las partes.</li>
+                        </ul>
+                    </div>
+            </div>
+        </section>
+
+        <!-- APARTADO 06: CONCLUSIONES -->
+        <section class="card-presentation" id="apartado-06">
             <div class="card-header">
                 <div class="card-title-group">
                     <div class="title-accent-bar"></div>
                     <h2 class="card-title">Conclusiones y siguientes pasos</h2>
                 </div>
-                <span class="section-tag">Apartado 05</span>
+                <span class="section-tag">Apartado 06</span>
             </div>
-
             <div class="verdict">
                 <div class="verdict-label">Antes de decidir</div>
-                <div class="verdict-title">La estructura BIM fortalece el fideicomiso; la v4 necesita una decisión comercial y tres ajustes de redacción antes de firma.</div>
+                <div class="verdict-title">La versión 005 resuelve los ajustes de redacción pendientes, pero contesta con contrapropuestas que B tiene que aceptar, modificar o rechazar.</div>
                 <p class="verdict-text">
-                    El paso a BIM mantiene el inmueble protegido contra gravámenes, mete las rentas a la <strong>Cuenta de Cobranza</strong> fiduciaria y agrega la reversión por incumplimiento. La v4 cierra el pago garantizado de <strong>$80,000 MXN (IVA incl.) por 12 meses</strong> e incorpora al Administrador, pero cambia el equilibrio del Comité Técnico a favor de B.
+                    Quedan alineados el gravamen de derechos, el flujo de rentas hacia la <strong>Cuenta de Cobranza</strong> y el pago garantizado de <strong>$80,000 MXN (IVA incl.)</strong>. Lo abierto se concentra en el equilibrio del Comité Técnico, la reversión y la venta de unidades.
                 </p>
                 <ol class="verdict-steps">
-                    <li><strong>Decidir</strong> si A acepta el voto de calidad de B en decisiones operativas.</li>
-                    <li><strong>Definir</strong> si se permite o se prohíbe gravar derechos fideicomisarios y alinear las Cláusulas 8ª-4 y 41ª-II.</li>
-                    <li><strong>Precisar</strong> que el Administrador cobra, pero los pagos se depositan en la Cuenta de Cobranza.</li>
-                    <li><strong>Limpiar</strong> los párrafos duplicados de la Cláusula 8ª y la numeración de la Cláusula 13ª.</li>
+                    <li><strong>Comité Técnico:</strong> sin voto de calidad, B decide sola lo que va por mayoría, pero A tiene veto en presupuesto, comisión, Administrador, dilución y cesiones, y ni la mediación ni el arbitraje lo superan. Definir qué asuntos acepta B por unanimidad; al menos la designación del Administrador debería tener una salida.</li>
+                    <li><strong>Reversión:</strong> responder al nuevo 2 Bis (montos de la pena y plazo de reincidencia) y a la propuesta de que la compensación a B no condicione la reversión.</li>
+                    <li><strong>Venta de unidades y moratorios:</strong> aceptar o no el avalúo con conformidad escrita de A y el regreso al 3% mensual.</li>
+                    <li><strong>Cifras y datos de B:</strong> confirmar B 27% y C 48%, los 4,040 m², la reserva de operación y el objeto social de Inventia y Rentarea Gamma.</li>
+                    <li><strong>Antes de firma:</strong> que la Notaría confirme que las condiciones de la compra de 1998 no impiden aportar el inmueble.</li>
                 </ol>
             </div>
         </section>
 
-        <!-- APARTADO 06: DOCUMENTOS -->
-        <section class="card-presentation" id="apartado-06">
+        <!-- APARTADO 07: DOCUMENTOS -->
+        <section class="card-presentation" id="apartado-07">
             <div class="card-header">
                 <div class="card-title-group">
                     <div class="title-accent-bar"></div>
                     <h2 class="card-title">Documentos analizados</h2>
                 </div>
-                <span class="section-tag">Apartado 06</span>
+                <span class="section-tag">Apartado 07</span>
             </div>
 
             <div class="table-responsive">
@@ -423,6 +670,12 @@
                         <tr>
                             <td><span class="doc-id">MID_20261201_004 v4</span></td>
                             <td>Proyecto de contrato de fideicomiso con control de cambios (v4)</td>
+                            <td>BIM</td>
+                            <td><span class="status-pill pill-same">Versión anterior</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="doc-id">MID_20261216_005</span></td>
+                            <td>Proyecto de contrato de fideicomiso con control de cambios y comentarios de A (respuesta a la v4)</td>
                             <td>BIM</td>
                             <td><span class="status-pill pill-v4">En revisión</span></td>
                         </tr>
